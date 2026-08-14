@@ -1,0 +1,5 @@
+# This file is NOT encrypted. It is only a template.
+# Create the real file with:
+# ansible-vault create group_vars/linux_servers/vault.yml
+vault_demo_secret: "<TRAINING_SECRET>"
+vault_admin_note: "<ENCRYPTED_NOTE>"

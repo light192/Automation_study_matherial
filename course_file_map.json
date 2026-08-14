@@ -1,0 +1,504 @@
+{
+  "1": [
+    {
+      "type": "Основной",
+      "path": "student/data/logs/lesson_01/auth_manual_demo.log",
+      "use": "Разберите события вручную и сравните вывод с вопросами занятия."
+    }
+  ],
+  "2": [
+    {
+      "type": "Стартовый проект",
+      "path": "student/starter_projects/lesson_02/automation_project/",
+      "use": "Скопируйте папку целиком и продолжайте работу в ней."
+    },
+    {
+      "type": "Исходный лог",
+      "path": "student/data/logs/lesson_02/auth_project_seed.log",
+      "use": "Используется как `automation_project/data/auth.log`."
+    }
+  ],
+  "3": [
+    {
+      "type": "Шаблон",
+      "path": "student/templates/lesson_03/automation_task_map.md",
+      "use": "Заполните карту пяти задач автоматизации."
+    },
+    {
+      "type": "Лог для ручного разбора",
+      "path": "student/data/logs/lesson_01/auth_manual_demo.log",
+      "use": "Используйте для проверки выбранного сценария."
+    }
+  ],
+  "4": [
+    {
+      "type": "Лог",
+      "path": "student/data/logs/lesson_01/auth_manual_demo.log",
+      "use": "Определите поля события."
+    },
+    {
+      "type": "CSV",
+      "path": "student/data/csv/failed_logins_clean.csv",
+      "use": "Сравните табличный формат с логом."
+    },
+    {
+      "type": "JSON",
+      "path": "student/data/json/events_array.json",
+      "use": "Найдите ключи, значения и объекты."
+    },
+    {
+      "type": "YAML",
+      "path": "student/data/yaml/lesson_04/event_example.yml",
+      "use": "Проверьте влияние отступов."
+    },
+    {
+      "type": "Конфигурация",
+      "path": "student/data/configs/sshd_config_weak.conf",
+      "use": "Выделите параметры и ИБ-риски."
+    }
+  ],
+  "5": [
+    {
+      "type": "Исходный лог",
+      "path": "student/data/logs/lesson_05/auth_reading_training.log",
+      "use": "Скопируйте как `automation_project/data/auth.log`."
+    },
+    {
+      "type": "Заготовка",
+      "path": "student/python/lesson_05/read_file_skeleton.py",
+      "use": "Скопируйте в `automation_project/src/main.py` и дополните."
+    }
+  ],
+  "6": [
+    {
+      "type": "Исходный лог",
+      "path": "student/data/logs/lesson_06/auth_filter_training.log",
+      "use": "Скопируйте как `automation_project/data/auth.log`."
+    },
+    {
+      "type": "Заготовка",
+      "path": "student/python/lesson_06/filter_failed_skeleton.py",
+      "use": "Дополните фильтрацию и сохранение результата."
+    },
+    {
+      "type": "Самопроверка",
+      "path": "student/expected/EXPECTED_METRICS.md",
+      "use": "Сравните число найденных строк."
+    }
+  ],
+  "7": [
+    {
+      "type": "Примеры строк",
+      "path": "student/data/logs/lesson_07/regex_examples.txt",
+      "use": "Проверяйте шаблон на каждой строке отдельно."
+    },
+    {
+      "type": "Расширенный лог",
+      "path": "student/data/logs/lesson_08/auth_regex_training.log",
+      "use": "Используйте после разбора примеров."
+    }
+  ],
+  "8": [
+    {
+      "type": "Исходный лог",
+      "path": "student/data/logs/lesson_08/auth_regex_training.log",
+      "use": "Скопируйте как `automation_project/data/auth.log`."
+    },
+    {
+      "type": "Заготовка",
+      "path": "student/python/lesson_08/regex_report_skeleton.py",
+      "use": "Дополните проверку IP и CSV-отчет."
+    },
+    {
+      "type": "Самопроверка",
+      "path": "student/expected/EXPECTED_METRICS.md",
+      "use": "Проверьте число корректно разобранных событий."
+    }
+  ],
+  "9": [
+    {
+      "type": "Пограничные случаи",
+      "path": "student/data/logs/lesson_09/auth_regex_edge_cases.log",
+      "use": "Проверьте `invalid user`, IPv6 и поврежденные строки."
+    },
+    {
+      "type": "Журнал тестирования",
+      "path": "student/templates/lesson_09/regex_test_log.md",
+      "use": "Фиксируйте ожидание, результат и исправление."
+    },
+    {
+      "type": "Контрольная точка",
+      "path": "student/checkpoints/checkpoint_after_lesson_09.zip",
+      "use": "Используйте только для восстановления проекта."
+    }
+  ],
+  "10": [
+    {
+      "type": "JSON-модель",
+      "path": "student/data/json/events_array.json",
+      "use": "Изучите список объектов и поля события."
+    },
+    {
+      "type": "Вложенный JSON",
+      "path": "student/data/json/events_nested.json",
+      "use": "Сравните плоскую и вложенную структуру."
+    }
+  ],
+  "11": [
+    {
+      "type": "Исходный лог",
+      "path": "student/data/logs/lesson_11/auth_counting_training.log",
+      "use": "Скопируйте как `automation_project/data/auth.log`."
+    },
+    {
+      "type": "Самопроверка",
+      "path": "student/expected/EXPECTED_METRICS.md",
+      "use": "Сравните TOP IP и количество событий."
+    }
+  ],
+  "12": [
+    {
+      "type": "Исходный лог",
+      "path": "student/data/logs/lesson_12/auth_reporting_training.log",
+      "use": "Скопируйте как `automation_project/data/auth.log`."
+    },
+    {
+      "type": "Образец CSV",
+      "path": "student/data/csv/failed_logins_clean.csv",
+      "use": "Сравните заголовки и типы значений."
+    },
+    {
+      "type": "Образец JSON",
+      "path": "student/data/json/events_array.json",
+      "use": "Сравните структуру с собственным отчетом."
+    },
+    {
+      "type": "CSV-риски",
+      "path": "student/data/csv/csv_formula_injection_demo.csv",
+      "use": "Не открывайте без анализа; обсудите защиту от формул."
+    }
+  ],
+  "13": [
+    {
+      "type": "Проблемные файлы",
+      "path": "student/data/errors/lesson_13_14/",
+      "use": "Изучите сценарии: пустой файл, шум, повреждение, кодировка и отсутствующий путь."
+    },
+    {
+      "type": "Инструкция",
+      "path": "student/data/errors/lesson_13_14/README.md",
+      "use": "Выполняйте сценарии по порядку."
+    }
+  ],
+  "14": [
+    {
+      "type": "Набор ошибок",
+      "path": "student/data/errors/lesson_13_14/",
+      "use": "Запустите скрипт на каждом входном файле."
+    },
+    {
+      "type": "Метрики рабочего лога",
+      "path": "student/expected/EXPECTED_METRICS.md",
+      "use": "После исправлений снова проверьте нормальный файл."
+    }
+  ],
+  "15": [
+    {
+      "type": "Чек-лист ревью",
+      "path": "student/templates/lesson_15/code_review_checklist.md",
+      "use": "Проверьте код и README."
+    },
+    {
+      "type": "Контрольная точка",
+      "path": "student/checkpoints/checkpoint_after_lesson_15.zip",
+      "use": "Используйте только для восстановления проекта."
+    }
+  ],
+  "16": [
+    {
+      "type": "Три входных файла",
+      "path": "student/data/logs/lesson_17/",
+      "use": "Спроектируйте параметры `--input`, `--csv`, `--json`, `--log`, `--top`."
+    },
+    {
+      "type": "Метрики",
+      "path": "student/expected/EXPECTED_METRICS.md",
+      "use": "Определите, какие данные должен фиксировать logging."
+    }
+  ],
+  "17": [
+    {
+      "type": "Данные дня 1",
+      "path": "student/data/logs/lesson_17/auth_cli_day1.log",
+      "use": "Первый CLI-запуск."
+    },
+    {
+      "type": "Данные дня 2",
+      "path": "student/data/logs/lesson_17/auth_cli_day2.log",
+      "use": "Повторный запуск без изменения кода."
+    },
+    {
+      "type": "Данные дня 3",
+      "path": "student/data/logs/lesson_17/auth_cli_day3.log",
+      "use": "Проверьте другое распределение событий."
+    }
+  ],
+  "18": [
+    {
+      "type": "Примеры prompt",
+      "path": "student/templates/lesson_18/safe_prompt_examples.md",
+      "use": "Сравните безопасный и небезопасный запрос."
+    },
+    {
+      "type": "Данные для обезличенного примера",
+      "path": "student/data/logs/lesson_07/regex_examples.txt",
+      "use": "Передавайте ИИ только учебные строки без секретов."
+    }
+  ],
+  "19": [
+    {
+      "type": "Проблемный черновик",
+      "path": "student/python/lesson_19/ai_draft_with_errors.py",
+      "use": "Не запускайте до ручной проверки."
+    },
+    {
+      "type": "Контрольный лог",
+      "path": "student/data/logs/lesson_19/auth_ai_check.log",
+      "use": "Используйте после исправления."
+    },
+    {
+      "type": "Шаблон отчета",
+      "path": "student/templates/lesson_20/ai_check_report_template.md",
+      "use": "Зафиксируйте найденные ошибки и доказательства."
+    }
+  ],
+  "20": [
+    {
+      "type": "Журнал ИИ",
+      "path": "student/templates/lesson_20/ai_log_template.md",
+      "use": "Скопируйте как `automation_project/notes/ai_log.md`."
+    },
+    {
+      "type": "AI-check",
+      "path": "student/templates/lesson_20/ai_check_report_template.md",
+      "use": "Скопируйте как `automation_project/notes/ai_check_report.md`."
+    },
+    {
+      "type": "Контрольная точка",
+      "path": "student/checkpoints/checkpoint_after_lesson_20.zip",
+      "use": "Используйте только для восстановления."
+    }
+  ],
+  "21": [
+    {
+      "type": "Описание стенда",
+      "path": "student/ansible/lesson_21/stand_description.md",
+      "use": "Сопоставьте роли control node и managed host."
+    },
+    {
+      "type": "Проверка среды",
+      "path": "student/tools/preflight_lab.py",
+      "use": "Запустите из корня проекта."
+    }
+  ],
+  "22": [
+    {
+      "type": "Inventory-шаблон",
+      "path": "student/ansible/lesson_22/inventory_template.ini",
+      "use": "Скопируйте как `automation_project/ansible/inventory.ini` и исправьте адрес."
+    },
+    {
+      "type": "Ошибочный host",
+      "path": "student/ansible/lesson_22/inventory_wrong_host.ini",
+      "use": "Используйте для диагностики `UNREACHABLE`."
+    },
+    {
+      "type": "Ошибочный user",
+      "path": "student/ansible/lesson_22/inventory_wrong_user.ini",
+      "use": "Используйте для диагностики `Permission denied`."
+    }
+  ],
+  "23": [
+    {
+      "type": "YAML корректный",
+      "path": "student/data/yaml/lesson_23/yaml_valid.yml",
+      "use": "Разберите структуру."
+    },
+    {
+      "type": "YAML с ошибкой",
+      "path": "student/data/yaml/lesson_23/yaml_bad_indent.yml",
+      "use": "Найдите и исправьте отступы."
+    },
+    {
+      "type": "Ad-hoc справочник",
+      "path": "student/ansible/lesson_23/ad_hoc_commands.md",
+      "use": "Используйте точные безопасные команды."
+    }
+  ],
+  "24": [
+    {
+      "type": "План проверки",
+      "path": "student/ansible/lesson_24/ad_hoc_check_plan.md",
+      "use": "Выполните команды на учебном managed host."
+    },
+    {
+      "type": "Конфигурации для сравнения",
+      "path": "student/data/configs/",
+      "use": "Сопоставьте фактический вывод со слабыми и безопасными примерами."
+    }
+  ],
+  "25": [
+    {
+      "type": "Шаблон отчета",
+      "path": "student/templates/lesson_25/server_check_report_template.md",
+      "use": "Скопируйте в `automation_project/ansible/server_check_report.md`."
+    },
+    {
+      "type": "Контрольная точка",
+      "path": "student/checkpoints/checkpoint_after_lesson_25.zip",
+      "use": "Используйте только для восстановления проекта."
+    }
+  ],
+  "26": [
+    {
+      "type": "Анатомия playbook",
+      "path": "student/ansible/lesson_26/playbook_anatomy.yml",
+      "use": "Подпишите назначение каждого элемента."
+    }
+  ],
+  "27": [
+    {
+      "type": "Заготовка playbook",
+      "path": "student/ansible/lesson_27/01_packages_services_skeleton.yml",
+      "use": "Скопируйте в `automation_project/ansible/playbooks/01_packages_services.yml`."
+    },
+    {
+      "type": "Inventory",
+      "path": "student/ansible/lesson_22/inventory_template.ini",
+      "use": "Исправьте под свой стенд."
+    }
+  ],
+  "28": [
+    {
+      "type": "Заготовка playbook",
+      "path": "student/ansible/lesson_28/02_users_ssh_skeleton.yml",
+      "use": "Дополните безопасную настройку пользователя и SSH."
+    },
+    {
+      "type": "Восстановление",
+      "path": "student/ansible/lesson_28/ssh_recovery.md",
+      "use": "Прочитайте до первого запуска."
+    },
+    {
+      "type": "Конфигурации",
+      "path": "student/data/configs/sshd_config_secure.conf",
+      "use": "Используйте как ориентир, а не как файл для слепого копирования."
+    }
+  ],
+  "29": [
+    {
+      "type": "Неидемпотентный пример",
+      "path": "student/ansible/lesson_29/not_idempotent.yml",
+      "use": "Объясните, почему каждый запуск меняет файл."
+    },
+    {
+      "type": "Идемпотентный пример",
+      "path": "student/ansible/lesson_29/idempotent.yml",
+      "use": "Сравните с предыдущим вариантом."
+    }
+  ],
+  "30": [
+    {
+      "type": "Шаблон Jinja2",
+      "path": "student/ansible/lesson_30/pm5_sshd_hardening.conf.j2",
+      "use": "Скопируйте в `automation_project/ansible/templates/`."
+    },
+    {
+      "type": "Заготовка playbook",
+      "path": "student/ansible/lesson_30/03_template_handler_skeleton.yml",
+      "use": "Дополните `template`, `validate` и handler."
+    }
+  ],
+  "31": [
+    {
+      "type": "Шаблон отчета",
+      "path": "student/templates/lesson_31/idempotence_check_template.md",
+      "use": "Скопируйте в `automation_project/ansible/reports/idempotence_check.md`."
+    },
+    {
+      "type": "Контрольная точка",
+      "path": "student/checkpoints/checkpoint_after_lesson_31.zip",
+      "use": "Используйте только для восстановления проекта."
+    }
+  ],
+  "32": [
+    {
+      "type": "Классификация данных",
+      "path": "student/ansible/lesson_32/secret_classification.csv",
+      "use": "Определите, что запрещено хранить открыто и отправлять в ИИ."
+    },
+    {
+      "type": "Примеры prompt",
+      "path": "student/templates/lesson_18/safe_prompt_examples.md",
+      "use": "Повторите правила обезличивания."
+    }
+  ],
+  "33": [
+    {
+      "type": "Открытые переменные",
+      "path": "student/ansible/lesson_33/vars.yml",
+      "use": "Скопируйте в `group_vars/linux_servers/vars.yml`."
+    },
+    {
+      "type": "Шаблон Vault",
+      "path": "student/ansible/lesson_33/vault.yml.example",
+      "use": "Не переименовывайте в рабочий Vault без шифрования."
+    },
+    {
+      "type": "Playbook",
+      "path": "student/ansible/lesson_33/04_secure_variables.yml",
+      "use": "Проверьте `no_log` и отсутствие вывода секрета."
+    }
+  ],
+  "34": [
+    {
+      "type": "Небезопасный ИИ-черновик",
+      "path": "student/ansible/lesson_34/ai_draft_unsafe.yml",
+      "use": "Не запускайте. Сначала выполните ручной AI-check."
+    },
+    {
+      "type": "Шаблон проверки",
+      "path": "student/templates/lesson_34/ai_check_ansible_template.md",
+      "use": "Зафиксируйте каждую проблему и исправление."
+    }
+  ],
+  "35": [
+    {
+      "type": "Финальный лог",
+      "path": "student/data/logs/lesson_35/auth_final_project.log",
+      "use": "Используйте для итогового запуска Python-скрипта."
+    },
+    {
+      "type": "Чек-лист проекта",
+      "path": "student/templates/lesson_35/final_project_checklist.md",
+      "use": "Проверьте все артефакты до защиты."
+    },
+    {
+      "type": "Метрики",
+      "path": "student/expected/EXPECTED_METRICS.md",
+      "use": "Сравните итоговый результат с эталоном."
+    }
+  ],
+  "36": [
+    {
+      "type": "Сценарий защиты",
+      "path": "student/templates/lesson_36/defense_scenario_template.md",
+      "use": "Подготовьте демонстрацию без лишних действий."
+    },
+    {
+      "type": "Рефлексия",
+      "path": "student/templates/lesson_36/reflection_template.md",
+      "use": "Заполните после защиты."
+    }
+  ]
+}

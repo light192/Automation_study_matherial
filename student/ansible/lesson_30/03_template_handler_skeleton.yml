@@ -1,0 +1,15 @@
+---
+- name: Apply SSH hardening template safely
+  hosts: linux_servers
+  become: true
+  vars:
+    permit_root_login: "no"
+    max_auth_tries: 3
+    login_grace_time: 30
+    password_authentication: "yes"
+  tasks:
+    # TODO: разместите шаблон в /etc/ssh/sshd_config.d/99-pm5-hardening.conf
+    # TODO: используйте validate: /usr/sbin/sshd -t -f %s
+    # TODO: уведомите handler Restart SSH
+  handlers:
+    # TODO: handler через ansible.builtin.service

@@ -1,0 +1,4 @@
+[
+  {"event": "failed_login", "user": "admin", "ip": "203.0.113.17"},
+  {"event": "failed_login", "user": "root", "ip": "192.0.2.44",}
+]

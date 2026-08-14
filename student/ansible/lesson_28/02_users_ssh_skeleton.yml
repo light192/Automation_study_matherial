@@ -1,0 +1,12 @@
+---
+- name: Create training administrator and apply safe SSH drop-in
+  hosts: linux_servers
+  become: true
+  vars:
+    training_admin: pm5admin
+    ssh_dropin: /etc/ssh/sshd_config.d/99-pm5-hardening.conf
+  tasks:
+    # TODO: создайте пользователя через ansible.builtin.user
+    # TODO: разверните безопасный drop-in через template
+    # TODO: проверьте конфигурацию командой sshd -t
+    # TODO: уведомите handler только после успешной проверки

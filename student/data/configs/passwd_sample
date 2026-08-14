@@ -1,0 +1,4 @@
+root:x:0:0:root:/root:/bin/bash
+student:x:1000:1000:Student:/home/student:/bin/bash
+analyst:x:1001:1001:Security Analyst:/home/analyst:/bin/bash
+backup:x:998:998:Backup Service:/var/lib/backup:/usr/sbin/nologin

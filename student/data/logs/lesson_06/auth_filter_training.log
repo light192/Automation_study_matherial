@@ -1,0 +1,850 @@
+Jul 01 10:03:09 jump01 sshd[6639]: Disconnected from authenticating user analyst 198.51.100.23 port 45639 [preauth]
+Jul 01 09:21:00 srv01 sshd[6358]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:19:03 srv02 sshd[6345]: Disconnected from authenticating user test 192.0.2.25 port 45345 [preauth]
+Jul 01 09:33:18 db01 systemd[6440]: Started Session 6440 of User backup.
+Jul 01 09:28:21 srv02 systemd[6407]: Started Session 6407 of User devops.
+Jul 01 08:37:48 srv01 sshd[6070]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 08:41:51 jump01 sshd[6097]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:05:15 srv02 sshd[6253]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:34:21 db01 systemd[6047]: Started Session 6047 of User test.
+Jul 01 09:21:18 srv02 sshd[6360]: Disconnected from authenticating user analyst 203.0.113.45 port 45360 [preauth]
+Jul 01 08:05:02 jump01 sshd[1827]: Failed password for test from 192.0.2.44 port 40027 ssh2
+Jul 01 08:45:36 web01 systemd[6122]: Started Session 6122 of User root.
+Jul 01 09:13:48 web01 sshd[6310]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 09:10:57 srv02 sshd[6291]: Disconnected from authenticating user admin 192.0.2.44 port 45291 [preauth]
+Jul 01 08:14:18 jump01 sshd[1878]: Failed password for invalid user administrator from 203.0.113.17 port 40078 ssh2
+Jul 01 08:49:57 srv01 sshd[6151]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 08:28:57 srv01 systemd[6011]: Started Session 6011 of User test.
+Jul 01 08:42:36 db01 sshd[6102]: Disconnected from authenticating user student 10.10.20.21 port 45102 [preauth]
+Jul 01 09:13:57 srv01 systemd[6311]: Started Session 6311 of User student.
+Jul 01 09:52:21 jump01 sshd[6567]: Disconnected from authenticating user admin 198.51.100.55 port 45567 [preauth]
+Jul 01 09:14:24 web01 systemd[6314]: Started Session 6314 of User service.
+Jul 01 08:49:12 srv02 systemd[6146]: Started Session 6146 of User root.
+Jul 01 08:54:54 db01 sshd[6184]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:44:24 web01 sshd[6514]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:13:07 srv01 sshd[1871]: Failed password for service from 198.51.100.14 port 40071 ssh2
+Jul 01 09:10:03 jump01 sshd[6285]: Disconnected from authenticating user admin 192.0.2.77 port 45285 [preauth]
+Jul 01 08:41:33 srv01 systemd[6095]: Started Session 6095 of User student.
+Jul 01 08:54:36 db01 systemd[6182]: Started Session 6182 of User student.
+Jul 01 08:37:55 jump01 sshd[4031]: Accepted password for student from 192.0.2.10 port 50031 ssh2
+Jul 01 08:00:13 web01 sshd[1801]: Failed password for backup from 192.0.2.44 port 40001 ssh2
+Jul 01 09:41:06 srv02 sshd[6492]: Disconnected from authenticating user service 203.0.113.17 port 45492 [preauth]
+Jul 01 09:40:30 srv01 systemd[6488]: Started Session 6488 of User test.
+Jul 01 09:31:39 jump01 sshd[6429]: Disconnected from authenticating user test 192.0.2.10 port 45429 [preauth]
+Jul 01 10:01:12 web01 systemd[6626]: Started Session 6626 of User devops.
+Jul 01 09:02:06 db01 sshd[6232]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 08:35:58 db01 sshd[4022]: Accepted password for devops from 198.51.100.14 port 50022 ssh2
+Jul 01 09:24:45 jump01 systemd[6383]: Started Session 6383 of User backup.
+Jul 01 09:56:15 db01 systemd[6593]: Started Session 6593 of User student.
+Jul 01 09:52:39 srv02 systemd[6569]: Started Session 6569 of User service.
+Jul 01 08:38:33 srv02 sshd[6075]: Disconnected from authenticating user analyst 192.168.56.31 port 45075 [preauth]
+Jul 01 08:27:54 jump01 sshd[6004]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 08:58:57 srv01 sshd[6211]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 10:04:30 web01 sshd[6648]: Disconnected from authenticating user backup 192.0.2.25 port 45648 [preauth]
+Jul 01 09:41:51 db01 systemd[6497]: Started Session 6497 of User service.
+Jul 01 09:42:27 srv01 sshd[6501]: Disconnected from authenticating user admin 203.0.113.45 port 45501 [preauth]
+Jul 01 08:54:09 web01 systemd[6179]: Started Session 6179 of User service.
+Jul 01 09:09:45 jump01 sshd[6283]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 08:45:27 srv01 sshd[6121]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 09:08:06 srv02 systemd[6272]: Started Session 6272 of User root.
+Jul 01 09:26:33 jump01 systemd[6395]: Started Session 6395 of User analyst.
+Jul 01 08:31:21 srv02 sshd[6027]: Disconnected from authenticating user analyst 192.168.56.31 port 45027 [preauth]
+Jul 01 09:45:36 db01 sshd[6522]: Disconnected from authenticating user analyst 192.0.2.77 port 45522 [preauth]
+Jul 01 09:37:57 srv01 sshd[6471]: Disconnected from authenticating user backup 198.51.100.14 port 45471 [preauth]
+Jul 01 08:47:24 srv02 systemd[6134]: Started Session 6134 of User backup.
+Jul 01 08:14:46 jump01 sshd[1880]: Failed password for admin from 203.0.113.45 port 40080 ssh2
+Jul 01 10:02:24 srv02 sshd[6634]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:05:51 srv01 systemd[6257]: Started Session 6257 of User devops.
+Jul 01 08:54:18 db01 sshd[6180]: Disconnected from authenticating user backup 203.0.113.17 port 45180 [preauth]
+Jul 01 08:45:54 jump01 sshd[6124]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 09:12:09 db01 systemd[6299]: Started Session 6299 of User service.
+Jul 01 09:39:00 web01 sshd[6478]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 09:28:39 srv02 sshd[6409]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:09:27 db01 systemd[6281]: Started Session 6281 of User student.
+Jul 01 08:33:45 srv02 sshd[6043]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:17:06 db01 systemd[6332]: Started Session 6332 of User analyst.
+Jul 01 08:38:21 jump01 sshd[4033]: Accepted publickey for devops from 198.51.100.14 port 50033 ssh2
+Jul 01 10:05:51 srv02 sshd[6657]: Disconnected from authenticating user devops 203.0.113.17 port 45657 [preauth]
+Jul 01 09:13:12 jump01 sshd[6306]: Disconnected from authenticating user devops 192.168.56.31 port 45306 [preauth]
+Jul 01 09:27:18 db01 sshd[6400]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 09:26:51 jump01 sshd[6397]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:43:48 db01 systemd[6110]: Started Session 6110 of User root.
+Jul 01 12:00:02 srv01 sshd[9997]: Failed password for invalid user from 203.0.113.17 port 22 ssh2
+Jul 01 08:08:52 jump01 sshd[1848]: Failed password for backup from 198.51.100.23 port 40048 ssh2
+Jul 01 08:35:06 db01 sshd[6052]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 09:06:54 srv02 sshd[6264]: Disconnected from authenticating user devops 192.0.2.77 port 45264 [preauth]
+Jul 01 09:59:06 srv01 sshd[6612]: Disconnected from authenticating user analyst 203.0.113.45 port 45612 [preauth]
+Jul 01 09:56:24 web01 sshd[6594]: Disconnected from authenticating user service 10.10.20.21 port 45594 [preauth]
+Jul 01 08:09:34 web01 sshd[1852]: Failed password for devops from 192.0.2.25 port 40052 ssh2
+Jul 01 08:46:39 jump01 sshd[6129]: Disconnected from authenticating user root 192.168.56.44 port 45129 [preauth]
+Jul 01 08:56:06 db01 sshd[6192]: Disconnected from authenticating user root 192.168.56.31 port 45192 [preauth]
+Jul 01 09:20:33 srv02 sshd[6355]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 09:56:51 jump01 sshd[6597]: Disconnected from authenticating user root 203.0.113.45 port 45597 [preauth]
+Jul 01 08:21:00 srv02 sshd[1914]: Failed password for student from 192.0.2.25 port 40114 ssh2
+Jul 01 09:51:18 web01 systemd[6560]: Started Session 6560 of User service.
+Jul 01 08:58:48 db01 sshd[6210]: Disconnected from authenticating user service 203.0.113.101 port 45210 [preauth]
+Jul 01 08:36:09 web01 systemd[6059]: Started Session 6059 of User service.
+Jul 01 09:12:18 srv02 sshd[6300]: Disconnected from authenticating user backup 192.0.2.77 port 45300 [preauth]
+Jul 01 09:28:48 srv01 systemd[6410]: Started Session 6410 of User test.
+Jul 01 08:31:48 srv02 sshd[6030]: Disconnected from authenticating user devops 192.168.56.31 port 45030 [preauth]
+Jul 01 09:38:24 db01 sshd[6474]: Disconnected from authenticating user student 10.10.20.21 port 45474 [preauth]
+Jul 01 09:13:30 jump01 systemd[6308]: Started Session 6308 of User admin.
+Jul 01 08:04:08 srv01 sshd[1822]: Failed password for root from 203.0.113.45 port 40022 ssh2
+Jul 01 09:14:51 web01 systemd[6317]: Started Session 6317 of User devops.
+Jul 01 08:57:36 jump01 sshd[6202]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 09:20:15 web01 systemd[6353]: Started Session 6353 of User test.
+Jul 01 08:09:55 db01 sshd[1854]: Failed password for devops from 192.168.56.31 port 40054 ssh2
+Jul 01 09:45:45 jump01 sshd[6523]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:53:15 web01 systemd[6173]: Started Session 6173 of User admin.
+Jul 01 08:35:32 srv01 sshd[4020]: Accepted password for test from 198.51.100.55 port 50020 ssh2
+Jul 01 08:42:45 srv01 sshd[6103]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 08:38:08 srv02 sshd[4032]: Accepted password for student from 192.0.2.10 port 50032 ssh2
+Jul 01 08:36:24 db01 sshd[4024]: Accepted publickey for service from 192.0.2.44 port 50024 ssh2
+Jul 01 09:51:36 jump01 sshd[6562]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:25:12 db01 systemd[6386]: Started Session 6386 of User devops.
+Jul 01 08:22:34 srv02 sshd[1923]: Failed password for root from 198.51.100.55 port 40123 ssh2
+Jul 01 08:01:18 web01 sshd[1807]: Failed password for backup from 192.168.56.44 port 40007 ssh2
+Jul 01 09:48:45 web01 sshd[6543]: Disconnected from authenticating user backup 10.10.20.21 port 45543 [preauth]
+Jul 01 08:39:09 db01 sshd[6079]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 09:40:39 srv02 sshd[6489]: Disconnected from authenticating user test 192.0.2.25 port 45489 [preauth]
+Jul 01 09:50:06 web01 sshd[6552]: Disconnected from authenticating user service 203.0.113.88 port 45552 [preauth]
+Jul 01 08:27:45 db01 sshd[6003]: Disconnected from authenticating user student 203.0.113.45 port 45003 [preauth]
+Jul 01 08:39:00 srv01 sshd[4036]: Accepted publickey for analyst from 192.0.2.25 port 50036 ssh2
+Jul 01 08:31:12 db01 systemd[6026]: Started Session 6026 of User admin.
+Jul 01 09:16:57 jump01 sshd[6331]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:48:45 web01 systemd[6143]: Started Session 6143 of User service.
+Jul 01 08:54:27 jump01 sshd[6181]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:02:50 web01 sshd[1815]: Failed password for student from 203.0.113.17 port 40015 ssh2
+
+Jul 01 08:50:33 srv01 systemd[6155]: Started Session 6155 of User test.
+Jul 01 12:00:03 srv01 sshd[9996]: Accepted password
+Jul 01 08:02:37 jump01 sshd[1814]: Failed password for admin from 198.51.100.23 port 40014 ssh2
+Jul 01 08:00:39 srv02 sshd[1803]: Failed password for backup from 10.10.20.21 port 40003 ssh2
+Jul 01 09:47:33 srv02 sshd[6535]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 08:09:10 web01 sshd[1850]: Failed password for devops from 203.0.113.17 port 40050 ssh2
+Jul 01 09:00:18 jump01 sshd[6220]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 08:49:48 web01 sshd[6150]: Disconnected from authenticating user admin 192.0.2.25 port 45150 [preauth]
+Jul 01 08:06:50 srv02 sshd[1837]: Failed password for devops from 203.0.113.17 port 40037 ssh2
+Jul 01 08:38:24 srv01 systemd[6074]: Started Session 6074 of User analyst.
+Jul 01 09:30:36 db01 systemd[6422]: Started Session 6422 of User test.
+Jul 01 09:07:21 jump01 sshd[6267]: Disconnected from authenticating user student 198.51.100.90 port 45267 [preauth]
+Jul 01 08:27:36 srv02 systemd[6002]: Started Session 6002 of User devops.
+Jul 01 08:36:18 web01 sshd[6060]: Disconnected from authenticating user devops 192.0.2.25 port 45060 [preauth]
+Jul 01 09:07:48 srv02 sshd[6270]: Disconnected from authenticating user analyst 192.168.56.31 port 45270 [preauth]
+Jul 01 09:50:42 db01 sshd[6556]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 09:37:21 srv01 systemd[6467]: Started Session 6467 of User student.
+Jul 01 09:47:24 srv02 sshd[6534]: Disconnected from authenticating user admin 192.0.2.44 port 45534 [preauth]
+Jul 01 08:35:24 srv01 sshd[6054]: Disconnected from authenticating user devops 198.51.100.55 port 45054 [preauth]
+Jul 01 08:13:12 srv01 sshd[1872]: Failed password for admin from 10.10.20.15 port 40072 ssh2
+Jul 01 08:00:46 db01 sshd[1804]: Failed password for invalid user postgres from 203.0.113.17 port 40004 ssh2
+Jul 01 09:04:21 web01 sshd[6247]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 08:33:36 jump01 sshd[6042]: Disconnected from authenticating user root 192.0.2.77 port 45042 [preauth]
+Jul 01 08:39:18 srv02 systemd[6080]: Started Session 6080 of User backup.
+Jul 01 09:10:21 db01 systemd[6287]: Started Session 6287 of User admin.
+Jul 01 08:23:53 srv02 sshd[1930]: Failed password for service from 198.51.100.90 port 40130 ssh2
+Jul 01 08:56:42 db01 sshd[6196]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 09:31:21 db01 sshd[6427]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 09:06:18 jump01 systemd[6260]: Started Session 6260 of User devops.
+Jul 01 09:05:42 web01 sshd[6256]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 08:33:09 srv01 sshd[6039]: Disconnected from authenticating user admin 192.168.56.31 port 45039 [preauth]
+Jul 01 09:26:15 db01 sshd[6393]: Disconnected from authenticating user analyst 203.0.113.101 port 45393 [preauth]
+Jul 01 08:56:24 srv02 systemd[6194]: Started Session 6194 of User analyst.
+Jul 01 09:07:03 jump01 sshd[6265]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 09:20:42 web01 systemd[6356]: Started Session 6356 of User backup.
+Jul 01 08:58:39 db01 systemd[6209]: Started Session 6209 of User root.
+Jul 01 09:18:27 srv01 systemd[6341]: Started Session 6341 of User student.
+Jul 01 08:11:03 srv02 sshd[1860]: Failed password for analyst from 192.0.2.77 port 40060 ssh2
+Jul 01 08:28:48 web01 sshd[6010]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 08:46:48 srv02 sshd[6130]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 08:59:06 jump01 systemd[6212]: Started Session 6212 of User service.
+Jul 01 08:17:08 srv01 sshd[1893]: Failed password for student from 10.10.20.21 port 40093 ssh2
+Jul 01 09:17:51 srv01 sshd[6337]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 08:32:43 srv01 sshd[4007]: Accepted password for devops from 192.0.2.44 port 50007 ssh2
+Jul 01 09:48:09 srv01 systemd[6539]: Started Session 6539 of User student.
+Jul 01 09:53:15 web01 sshd[6573]: Disconnected from authenticating user test 192.168.56.44 port 45573 [preauth]
+Jul 01 09:00:45 srv02 sshd[6223]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:53:51 db01 sshd[6577]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:06:20 srv01 sshd[1834]: Failed password for test from 192.168.56.44 port 40034 ssh2
+Jul 01 09:16:21 srv01 sshd[6327]: Disconnected from authenticating user devops 203.0.113.45 port 45327 [preauth]
+Jul 01 08:42:54 jump01 systemd[6104]: Started Session 6104 of User root.
+Jul 01 08:13:23 srv02 sshd[1873]: Failed password for service from 198.51.100.23 port 40073 ssh2
+Jul 01 09:16:48 db01 sshd[6330]: Disconnected from authenticating user service 198.51.100.23 port 45330 [preauth]
+Jul 01 10:06:18 srv02 sshd[6660]: Disconnected from authenticating user devops 192.0.2.10 port 45660 [preauth]
+Jul 01 09:08:33 srv01 systemd[6275]: Started Session 6275 of User service.
+Jul 01 09:34:48 db01 sshd[6450]: Disconnected from authenticating user service 198.51.100.14 port 45450 [preauth]
+Jul 01 09:46:30 db01 sshd[6528]: Disconnected from authenticating user service 192.0.2.44 port 45528 [preauth]
+Jul 01 10:03:36 srv02 sshd[6642]: Disconnected from authenticating user admin 198.51.100.90 port 45642 [preauth]
+Jul 01 10:01:03 web01 sshd[6625]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 08:29:33 srv02 sshd[6015]: Disconnected from authenticating user test 192.0.2.77 port 45015 [preauth]
+Jul 01 09:16:30 jump01 sshd[6328]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 08:46:57 srv01 systemd[6131]: Started Session 6131 of User devops.
+Jul 01 08:33:54 db01 systemd[6044]: Started Session 6044 of User backup.
+Jul 01 09:03:45 jump01 sshd[6243]: Disconnected from authenticating user admin 10.10.20.21 port 45243 [preauth]
+Jul 01 08:19:27 jump01 sshd[1906]: Failed password for invalid user guest from 203.0.113.17 port 40106 ssh2
+Jul 01 08:15:27 srv02 sshd[1884]: Failed password for devops from 10.10.20.21 port 40084 ssh2
+Jul 01 09:04:30 srv02 systemd[6248]: Started Session 6248 of User service.
+Jul 01 08:43:39 jump01 sshd[6109]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 08:42:27 jump01 systemd[6101]: Started Session 6101 of User student.
+Jul 01 08:01:33 web01 sshd[1808]: Failed password for backup from 203.0.113.88 port 40008 ssh2
+Jul 01 09:52:12 srv02 systemd[6566]: Started Session 6566 of User student.
+Jul 01 09:26:42 db01 sshd[6396]: Disconnected from authenticating user service 203.0.113.88 port 45396 [preauth]
+Jul 01 08:34:39 jump01 sshd[6049]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 08:51:45 jump01 sshd[6163]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 09:45:27 db01 systemd[6521]: Started Session 6521 of User service.
+Jul 01 09:09:36 db01 sshd[6282]: Disconnected from authenticating user devops 192.0.2.44 port 45282 [preauth]
+Jul 01 08:16:34 jump01 sshd[1890]: Failed password for backup from 203.0.113.45 port 40090 ssh2
+Jul 01 09:25:21 srv02 sshd[6387]: Disconnected from authenticating user test 192.0.2.77 port 45387 [preauth]
+Jul 01 08:14:11 srv01 sshd[1877]: Failed password for invalid user oracle from 203.0.113.17 port 40077 ssh2
+Jul 01 10:05:24 srv02 sshd[6654]: Disconnected from authenticating user test 198.51.100.90 port 45654 [preauth]
+Jul 01 09:49:12 web01 sshd[6546]: Disconnected from authenticating user student 192.0.2.44 port 45546 [preauth]
+Jul 01 09:47:51 srv02 sshd[6537]: Disconnected from authenticating user test 198.51.100.23 port 45537 [preauth]
+Jul 01 09:49:30 jump01 systemd[6548]: Started Session 6548 of User devops.
+Jul 01 08:32:06 srv01 systemd[6032]: Started Session 6032 of User student.
+Jul 01 09:29:51 srv02 sshd[6417]: Disconnected from authenticating user analyst 192.0.2.10 port 45417 [preauth]
+Jul 01 09:52:03 web01 sshd[6565]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 08:51:36 jump01 sshd[6162]: Disconnected from authenticating user admin 10.10.20.15 port 45162 [preauth]
+Jul 01 09:02:42 jump01 systemd[6236]: Started Session 6236 of User devops.
+Jul 01 08:11:22 web01 sshd[1862]: Failed password for admin from 192.0.2.44 port 40062 ssh2
+Jul 01 09:46:03 srv01 sshd[6525]: Disconnected from authenticating user backup 198.51.100.90 port 45525 [preauth]
+Jul 01 09:21:27 db01 sshd[6361]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 08:45:18 db01 sshd[6120]: Disconnected from authenticating user devops 192.168.56.44 port 45120 [preauth]
+Jul 01 08:23:44 srv02 sshd[1929]: Failed password for test from 198.51.100.90 port 40129 ssh2
+Jul 01 09:34:21 srv02 sshd[6447]: Disconnected from authenticating user analyst 192.0.2.10 port 45447 [preauth]
+Jul 01 08:16:04 jump01 sshd[1887]: Failed password for test from 192.0.2.77 port 40087 ssh2
+Jul 01 09:11:42 srv01 systemd[6296]: Started Session 6296 of User root.
+Jul 01 08:57:54 jump01 sshd[6204]: Disconnected from authenticating user admin 203.0.113.88 port 45204 [preauth]
+Jul 01 08:32:24 jump01 sshd[6034]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 09:04:39 jump01 sshd[6249]: Disconnected from authenticating user admin 203.0.113.17 port 45249 [preauth]
+Jul 01 09:55:39 db01 sshd[6589]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 08:34:12 jump01 sshd[6046]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 08:28:21 srv02 sshd[6007]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 08:09:45 srv02 sshd[1853]: Failed password for service from 192.0.2.44 port 40053 ssh2
+Jul 01 10:02:15 srv01 sshd[6633]: Disconnected from authenticating user student 192.0.2.10 port 45633 [preauth]
+Jul 01 08:36:00 jump01 sshd[6058]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 08:34:53 srv01 sshd[4017]: Accepted password for test from 198.51.100.14 port 50017 ssh2
+Jul 01 09:27:54 srv01 systemd[6404]: Started Session 6404 of User devops.
+Jul 01 12:00:00 srv01 sshd[9999]: Failed password for admin from 999.999.1.1 port 22 ssh2
+Jul 01 09:48:18 srv01 sshd[6540]: Disconnected from authenticating user root 198.51.100.14 port 45540 [preauth]
+Jul 01 09:32:42 db01 sshd[6436]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 09:13:03 srv02 systemd[6305]: Started Session 6305 of User root.
+Jul 01 09:54:09 srv01 sshd[6579]: Disconnected from authenticating user student 192.0.2.25 port 45579 [preauth]
+Jul 01 09:57:00 jump01 sshd[6598]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 09:17:24 srv01 sshd[6334]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 08:47:06 srv01 sshd[6132]: Disconnected from authenticating user devops 198.51.100.55 port 45132 [preauth]
+Jul 01 08:50:15 jump01 sshd[6153]: Disconnected from authenticating user test 192.168.56.31 port 45153 [preauth]
+Jul 01 08:23:07 db01 sshd[1926]: Failed password for backup from 203.0.113.17 port 40126 ssh2
+Jul 01 09:09:00 jump01 systemd[6278]: Started Session 6278 of User backup.
+Jul 01 10:04:12 srv02 sshd[6646]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 09:43:48 srv01 sshd[6510]: Disconnected from authenticating user student 192.0.2.25 port 45510 [preauth]
+Jul 01 09:36:54 srv02 systemd[6464]: Started Session 6464 of User test.
+Jul 01 08:43:12 jump01 sshd[6106]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:15:54 jump01 sshd[6324]: Disconnected from authenticating user admin 198.51.100.14 port 45324 [preauth]
+Jul 01 08:28:12 db01 sshd[6006]: Disconnected from authenticating user root 198.51.100.90 port 45006 [preauth]
+Jul 01 09:06:45 web01 systemd[6263]: Started Session 6263 of User student.
+Jul 01 09:42:54 db01 sshd[6504]: Disconnected from authenticating user analyst 192.168.56.31 port 45504 [preauth]
+Jul 01 09:02:51 db01 sshd[6237]: Disconnected from authenticating user test 192.0.2.25 port 45237 [preauth]
+Jul 01 09:51:09 jump01 sshd[6559]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 09:24:18 jump01 systemd[6380]: Started Session 6380 of User student.
+Jul 01 08:21:07 srv02 sshd[1915]: Failed password for test from 203.0.113.101 port 40115 ssh2
+Jul 01 08:40:30 srv02 sshd[6088]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 09:04:48 srv01 sshd[6250]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 09:34:03 db01 sshd[6445]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:24:27 web01 sshd[6381]: Disconnected from authenticating user analyst 192.168.56.44 port 45381 [preauth]
+Jul 01 09:53:33 srv01 systemd[6575]: Started Session 6575 of User root.
+Jul 01 09:35:15 srv01 sshd[6453]: Disconnected from authenticating user student 192.168.56.31 port 45453 [preauth]
+Jul 01 08:14:51 db01 sshd[1881]: Failed password for admin from 192.168.56.31 port 40081 ssh2
+Jul 01 08:24:06 web01 sshd[1931]: Failed password for backup from 203.0.113.101 port 40131 ssh2
+Jul 01 08:37:39 srv02 sshd[6069]: Disconnected from authenticating user analyst 10.10.20.21 port 45069 [preauth]
+Jul 01 09:52:48 srv02 sshd[6570]: Disconnected from authenticating user devops 192.0.2.25 port 45570 [preauth]
+Jul 01 08:34:57 jump01 sshd[6051]: Disconnected from authenticating user admin 192.168.56.31 port 45051 [preauth]
+Jul 01 08:38:42 srv02 sshd[6076]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 08:26:20 web01 sshd[1943]: Failed password for student from 192.168.56.31 port 40143 ssh2
+Jul 01 08:35:06 srv02 sshd[4018]: Accepted publickey for service from 192.0.2.77 port 50018 ssh2
+Jul 01 08:17:50 srv01 sshd[1897]: Failed password for admin from 192.0.2.10 port 40097 ssh2
+Jul 01 09:26:06 db01 systemd[6392]: Started Session 6392 of User backup.
+Jul 01 08:57:09 web01 sshd[6199]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:52:30 web01 sshd[6568]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 08:45:09 srv01 systemd[6119]: Started Session 6119 of User backup.
+Jul 01 09:04:03 db01 systemd[6245]: Started Session 6245 of User service.
+Jul 01 09:36:00 srv02 systemd[6458]: Started Session 6458 of User backup.
+Jul 01 08:05:12 srv01 sshd[1828]: Failed password for backup from 10.10.20.15 port 40028 ssh2
+Jul 01 09:43:21 db01 sshd[6507]: Disconnected from authenticating user analyst 203.0.113.17 port 45507 [preauth]
+Jul 01 09:11:24 jump01 sshd[6294]: Disconnected from authenticating user test 203.0.113.17 port 45294 [preauth]
+Jul 01 10:04:48 web01 systemd[6650]: Started Session 6650 of User root.
+Jul 01 08:33:48 web01 sshd[4012]: Accepted publickey for service from 10.10.20.15 port 50012 ssh2
+Jul 01 08:07:09 jump01 sshd[1839]: Failed password for root from 192.0.2.44 port 40039 ssh2
+Jul 01 09:18:18 db01 sshd[6340]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:20:51 db01 sshd[6357]: Disconnected from authenticating user backup 192.168.56.31 port 45357 [preauth]
+Jul 01 08:18:13 srv01 sshd[1899]: Failed password for student from 192.0.2.77 port 40099 ssh2
+Jul 01 09:09:18 srv02 sshd[6280]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:32:17 web01 sshd[4005]: Accepted password for analyst from 198.51.100.90 port 50005 ssh2
+Jul 01 08:16:22 jump01 sshd[1889]: Failed password for analyst from 198.51.100.55 port 40089 ssh2
+Jul 01 09:30:54 srv02 sshd[6424]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 09:34:30 db01 sshd[6448]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 08:39:00 srv02 sshd[6078]: Disconnected from authenticating user student 198.51.100.90 port 45078 [preauth]
+Jul 01 09:14:42 jump01 sshd[6316]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 09:11:33 web01 sshd[6295]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 09:45:18 jump01 sshd[6520]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 09:19:12 srv02 sshd[6346]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 08:03:54 srv01 sshd[1821]: Failed password for service from 203.0.113.45 port 40021 ssh2
+Jul 01 08:09:28 web01 sshd[1851]: Failed password for devops from 192.168.56.44 port 40051 ssh2
+Jul 01 08:48:27 jump01 sshd[6141]: Disconnected from authenticating user service 198.51.100.23 port 45141 [preauth]
+Jul 01 08:47:15 db01 sshd[6133]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 09:10:39 srv01 sshd[6289]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:33:09 db01 sshd[4009]: Accepted publickey for backup from 10.10.20.15 port 50009 ssh2
+Jul 01 09:49:48 web01 sshd[6550]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:24:00 srv01 sshd[6378]: Disconnected from authenticating user analyst 203.0.113.17 port 45378 [preauth]
+Jul 01 09:44:06 web01 systemd[6512]: Started Session 6512 of User student.
+Jul 01 10:00:09 web01 sshd[6619]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:32:06 srv02 sshd[6432]: Disconnected from authenticating user test 203.0.113.88 port 45432 [preauth]
+Jul 01 10:05:06 db01 sshd[6652]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 08:32:56 jump01 sshd[4008]: Accepted password for analyst from 198.51.100.14 port 50008 ssh2
+Jul 01 08:18:04 web01 sshd[1898]: Failed password for analyst from 192.0.2.25 port 40098 ssh2
+Jul 01 08:58:12 jump01 systemd[6206]: Started Session 6206 of User admin.
+Jul 01 09:02:33 web01 sshd[6235]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:16:03 jump01 sshd[6325]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 08:31:51 jump01 sshd[4003]: Accepted publickey for devops from 192.0.2.44 port 50003 ssh2
+Jul 01 09:53:42 jump01 sshd[6576]: Disconnected from authenticating user devops 192.168.56.31 port 45576 [preauth]
+Jul 01 08:17:32 srv02 sshd[1895]: Failed password for root from 198.51.100.90 port 40095 ssh2
+Jul 01 08:29:42 srv01 sshd[6016]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:12:00 srv02 sshd[6298]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:25:58 srv01 sshd[1941]: Failed password for test from 10.10.20.15 port 40141 ssh2
+Jul 01 08:37:57 srv02 systemd[6071]: Started Session 6071 of User test.
+Jul 01 09:19:30 srv01 sshd[6348]: Disconnected from authenticating user analyst 203.0.113.17 port 45348 [preauth]
+Jul 01 09:40:57 db01 systemd[6491]: Started Session 6491 of User student.
+Jul 01 08:43:03 jump01 sshd[6105]: Disconnected from authenticating user backup 10.10.20.21 port 45105 [preauth]
+Jul 01 08:48:54 db01 sshd[6144]: Disconnected from authenticating user analyst 10.10.20.21 port 45144 [preauth]
+Jul 01 09:42:36 web01 sshd[6502]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 08:23:02 web01 sshd[1925]: Failed password for service from 192.0.2.25 port 40125 ssh2
+Jul 01 08:02:07 srv02 sshd[1811]: Failed password for root from 192.168.56.31 port 40011 ssh2
+Jul 01 08:08:06 jump01 sshd[1844]: Failed password for admin from 203.0.113.101 port 40044 ssh2
+Jul 01 10:03:00 srv01 systemd[6638]: Started Session 6638 of User student.
+Jul 01 09:03:36 web01 systemd[6242]: Started Session 6242 of User root.
+Jul 01 08:37:42 srv01 sshd[4030]: Accepted publickey for service from 10.10.20.15 port 50030 ssh2
+Jul 01 08:16:56 srv02 sshd[1892]: Failed password for admin from 192.0.2.25 port 40092 ssh2
+Jul 01 10:00:54 srv01 sshd[6624]: Disconnected from authenticating user service 10.10.20.21 port 45624 [preauth]
+Jul 01 09:18:54 jump01 systemd[6344]: Started Session 6344 of User test.
+Jul 01 08:08:27 db01 sshd[1846]: Failed password for root from 198.51.100.14 port 40046 ssh2
+Jul 01 09:31:30 srv02 systemd[6428]: Started Session 6428 of User student.
+Jul 01 09:30:27 srv02 sshd[6421]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:33:00 jump01 sshd[6438]: Disconnected from authenticating user backup 192.0.2.77 port 45438 [preauth]
+Jul 01 08:02:14 srv01 sshd[1812]: Failed password for service from 10.10.20.15 port 40012 ssh2
+Jul 01 08:52:48 srv02 systemd[6170]: Started Session 6170 of User test.
+Jul 01 09:46:48 srv01 systemd[6530]: Started Session 6530 of User devops.
+Jul 01 08:28:03 srv01 systemd[6005]: Started Session 6005 of User root.
+Jul 01 09:46:57 srv02 sshd[6531]: Disconnected from authenticating user analyst 192.0.2.10 port 45531 [preauth]
+Jul 01 08:49:03 web01 sshd[6145]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 08:37:16 db01 sshd[4028]: Accepted password for analyst from 192.0.2.44 port 50028 ssh2
+Jul 01 09:01:30 web01 sshd[6228]: Disconnected from authenticating user service 198.51.100.90 port 45228 [preauth]
+Jul 01 08:00:03 db01 sshd[1800]: Failed password for test from 192.0.2.25 port 40000 ssh2
+Jul 01 09:39:09 web01 systemd[6479]: Started Session 6479 of User root.
+Jul 01 08:11:14 jump01 sshd[1861]: Failed password for admin from 192.0.2.77 port 40061 ssh2
+Jul 01 10:01:57 srv02 sshd[6631]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 10:04:21 db01 systemd[6647]: Started Session 6647 of User admin.
+Jul 01 08:58:03 srv01 sshd[6205]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 08:24:50 srv01 sshd[1935]: Failed password for test from 198.51.100.55 port 40135 ssh2
+Jul 01 09:13:21 srv01 sshd[6307]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 09:33:27 srv02 sshd[6441]: Disconnected from authenticating user student 198.51.100.14 port 45441 [preauth]
+Jul 01 08:44:42 db01 systemd[6116]: Started Session 6116 of User analyst.
+Jul 01 09:23:51 db01 systemd[6377]: Started Session 6377 of User devops.
+Jul 01 08:03:44 srv01 sshd[1820]: Failed password for admin from 192.168.56.44 port 40020 ssh2
+Jul 01 08:03:03 srv01 sshd[1816]: Failed password for analyst from 192.0.2.10 port 40016 ssh2
+Jul 01 09:39:54 db01 sshd[6484]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 08:56:51 web01 systemd[6197]: Started Session 6197 of User test.
+Jul 01 09:04:57 srv02 systemd[6251]: Started Session 6251 of User devops.
+Jul 01 09:55:03 web01 sshd[6585]: Disconnected from authenticating user backup 192.0.2.77 port 45585 [preauth]
+Jul 01 09:08:15 jump01 sshd[6273]: Disconnected from authenticating user analyst 192.0.2.10 port 45273 [preauth]
+Jul 01 09:31:48 srv02 sshd[6430]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 09:43:39 db01 systemd[6509]: Started Session 6509 of User test.
+Jul 01 09:06:00 srv01 sshd[6258]: Disconnected from authenticating user backup 198.51.100.55 port 45258 [preauth]
+Jul 01 08:17:15 srv01 sshd[1894]: Failed password for backup from 192.0.2.10 port 40094 ssh2
+Jul 01 08:53:06 srv02 sshd[6172]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 08:09:00 web01 sshd[1849]: Failed password for backup from 192.0.2.25 port 40049 ssh2
+Jul 01 08:44:51 web01 sshd[6117]: Disconnected from authenticating user test 10.10.20.21 port 45117 [preauth]
+Jul 01 08:35:19 web01 sshd[4019]: Accepted password for analyst from 192.0.2.25 port 50019 ssh2
+Jul 01 10:03:18 jump01 sshd[6640]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 09:44:15 jump01 sshd[6513]: Disconnected from authenticating user devops 10.10.20.15 port 45513 [preauth]
+Jul 01 08:40:03 srv01 sshd[6085]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 09:36:27 db01 systemd[6461]: Started Session 6461 of User test.
+Jul 01 09:32:24 srv01 systemd[6434]: Started Session 6434 of User admin.
+Jul 01 08:06:04 web01 sshd[1833]: Failed password for student from 198.51.100.55 port 40033 ssh2
+Jul 01 09:56:42 srv02 systemd[6596]: Started Session 6596 of User analyst.
+Jul 01 09:48:27 web01 sshd[6541]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 08:55:30 db01 systemd[6188]: Started Session 6188 of User admin.
+Jul 01 08:44:06 db01 sshd[6112]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:30:09 web01 systemd[6419]: Started Session 6419 of User admin.
+Jul 01 09:09:54 srv01 systemd[6284]: Started Session 6284 of User service.
+Jul 01 08:36:54 web01 sshd[6064]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 09:57:45 db01 sshd[6603]: Disconnected from authenticating user root 192.0.2.44 port 45603 [preauth]
+Jul 01 08:52:30 jump01 sshd[6168]: Disconnected from authenticating user devops 203.0.113.45 port 45168 [preauth]
+Jul 01 09:00:09 db01 sshd[6219]: Disconnected from authenticating user devops 192.0.2.77 port 45219 [preauth]
+Jul 01 09:56:33 web01 sshd[6595]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 09:09:09 db01 sshd[6279]: Disconnected from authenticating user student 192.0.2.25 port 45279 [preauth]
+Jul 01 08:21:17 jump01 sshd[1916]: Failed password for student from 192.168.56.44 port 40116 ssh2
+Jul 01 08:24:15 db01 sshd[1932]: Failed password for analyst from 192.168.56.44 port 40132 ssh2
+Jul 01 10:04:03 jump01 sshd[6645]: Disconnected from authenticating user student 192.0.2.77 port 45645 [preauth]
+Jul 01 08:20:14 db01 sshd[1910]: Failed password for admin from 203.0.113.17 port 40110 ssh2
+Jul 01 08:59:33 web01 systemd[6215]: Started Session 6215 of User student.
+Jul 01 09:29:42 srv01 systemd[6416]: Started Session 6416 of User root.
+Jul 01 08:56:33 db01 sshd[6195]: Disconnected from authenticating user root 203.0.113.17 port 45195 [preauth]
+Jul 01 09:36:09 web01 sshd[6459]: Disconnected from authenticating user service 198.51.100.23 port 45459 [preauth]
+Jul 01 08:31:12 jump01 sshd[4000]: Accepted publickey for analyst from 192.0.2.44 port 50000 ssh2
+Jul 01 09:33:36 srv01 sshd[6442]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:02:30 db01 sshd[1813]: Failed password for invalid user guest from 203.0.113.17 port 40013 ssh2
+Jul 01 09:01:21 db01 systemd[6227]: Started Session 6227 of User admin.
+Jul 01 08:35:33 db01 sshd[6055]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 08:42:18 db01 sshd[6100]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:22:45 web01 sshd[1924]: Failed password for invalid user ubuntu-test from 203.0.113.17 port 40124 ssh2
+Jul 01 09:43:57 web01 sshd[6511]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:55:21 jump01 systemd[6587]: Started Session 6587 of User admin.
+Jul 01 09:00:27 web01 systemd[6221]: Started Session 6221 of User analyst.
+Jul 01 08:43:30 srv02 sshd[6108]: Disconnected from authenticating user root 10.10.20.21 port 45108 [preauth]
+Jul 01 09:29:06 srv02 sshd[6412]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:52:57 jump01 sshd[6171]: Disconnected from authenticating user analyst 203.0.113.45 port 45171 [preauth]
+Jul 01 08:30:27 jump01 sshd[6021]: Disconnected from authenticating user test 192.168.56.31 port 45021 [preauth]
+Jul 01 08:34:03 srv02 sshd[6045]: Disconnected from authenticating user admin 192.0.2.44 port 45045 [preauth]
+Jul 01 09:35:42 jump01 sshd[6456]: Disconnected from authenticating user devops 10.10.20.21 port 45456 [preauth]
+Jul 01 10:03:54 srv01 systemd[6644]: Started Session 6644 of User devops.
+Jul 01 08:49:21 srv01 sshd[6147]: Disconnected from authenticating user backup 203.0.113.101 port 45147 [preauth]
+Jul 01 08:15:37 srv02 sshd[1885]: Failed password for devops from 203.0.113.45 port 40085 ssh2
+Jul 01 08:55:39 jump01 sshd[6189]: Disconnected from authenticating user admin 192.0.2.25 port 45189 [preauth]
+Jul 01 08:49:39 db01 systemd[6149]: Started Session 6149 of User test.
+Jul 01 08:45:45 srv01 sshd[6123]: Disconnected from authenticating user backup 203.0.113.88 port 45123 [preauth]
+Jul 01 09:22:30 db01 systemd[6368]: Started Session 6368 of User backup.
+Jul 01 08:07:49 web01 sshd[1842]: Failed password for root from 192.0.2.77 port 40042 ssh2
+Jul 01 09:37:03 srv02 sshd[6465]: Disconnected from authenticating user analyst 192.0.2.44 port 45465 [preauth]
+Jul 01 09:00:36 db01 sshd[6222]: Disconnected from authenticating user admin 10.10.20.15 port 45222 [preauth]
+Jul 01 08:46:12 srv01 sshd[6126]: Disconnected from authenticating user devops 10.10.20.21 port 45126 [preauth]
+Jul 01 09:24:09 srv02 sshd[6379]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:51:18 jump01 sshd[6160]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:39:45 srv02 systemd[6083]: Started Session 6083 of User student.
+Jul 01 08:31:30 jump01 sshd[6028]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 08:35:15 db01 systemd[6053]: Started Session 6053 of User student.
+Jul 01 08:28:30 srv01 systemd[6008]: Started Session 6008 of User devops.
+Jul 01 09:33:09 jump01 sshd[6439]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 08:12:21 jump01 sshd[1867]: Failed password for backup from 203.0.113.17 port 40067 ssh2
+Jul 01 08:44:24 srv02 sshd[6114]: Disconnected from authenticating user admin 192.0.2.77 port 45114 [preauth]
+Jul 01 08:36:27 srv02 sshd[6061]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 08:51:27 srv02 systemd[6161]: Started Session 6161 of User test.
+Jul 01 09:44:33 srv02 systemd[6515]: Started Session 6515 of User backup.
+Jul 01 09:35:24 web01 sshd[6454]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 10:03:27 web01 systemd[6641]: Started Session 6641 of User test.
+Jul 01 09:38:33 srv01 sshd[6475]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 08:13:48 web01 sshd[1875]: Failed password for admin from 198.51.100.90 port 40075 ssh2
+Jul 01 09:34:39 jump01 systemd[6449]: Started Session 6449 of User student.
+Jul 01 09:47:06 web01 sshd[6532]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 08:20:37 db01 sshd[1912]: Failed password for service from 192.168.56.31 port 40112 ssh2
+Jul 01 08:36:37 srv02 sshd[4025]: Accepted password for test from 192.0.2.10 port 50025 ssh2
+Jul 01 09:36:45 srv01 sshd[6463]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 08:58:21 db01 sshd[6207]: Disconnected from authenticating user student 203.0.113.101 port 45207 [preauth]
+Jul 01 09:54:36 srv02 sshd[6582]: Disconnected from authenticating user test 192.0.2.25 port 45582 [preauth]
+Jul 01 09:59:33 db01 sshd[6615]: Disconnected from authenticating user student 198.51.100.90 port 45615 [preauth]
+Jul 01 09:40:12 web01 sshd[6486]: Disconnected from authenticating user devops 203.0.113.101 port 45486 [preauth]
+Jul 01 09:03:27 jump01 sshd[6241]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 08:14:02 srv01 sshd[1876]: Failed password for analyst from 198.51.100.90 port 40076 ssh2
+Jul 01 09:11:15 srv01 systemd[6293]: Started Session 6293 of User service.
+Jul 01 09:08:24 db01 sshd[6274]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 09:49:39 srv02 sshd[6549]: Disconnected from authenticating user student 192.0.2.25 port 45549 [preauth]
+Jul 01 08:54:45 web01 sshd[6183]: Disconnected from authenticating user backup 10.10.20.21 port 45183 [preauth]
+Jul 01 08:21:56 web01 sshd[1919]: Failed password for service from 198.51.100.55 port 40119 ssh2
+Jul 01 08:15:51 srv02 sshd[1886]: Failed password for devops from 203.0.113.88 port 40086 ssh2
+Jul 01 08:34:30 web01 sshd[6048]: Disconnected from authenticating user devops 203.0.113.45 port 45048 [preauth]
+Jul 01 08:08:16 jump01 sshd[1845]: Failed password for service from 203.0.113.17 port 40045 ssh2
+Jul 01 08:12:09 db01 sshd[1866]: Failed password for test from 192.168.56.31 port 40066 ssh2
+Jul 01 08:39:13 web01 sshd[4037]: Accepted password for service from 192.0.2.44 port 50037 ssh2
+Jul 01 10:02:33 web01 systemd[6635]: Started Session 6635 of User student.
+Jul 01 09:23:06 jump01 sshd[6372]: Disconnected from authenticating user analyst 10.10.20.21 port 45372 [preauth]
+Jul 01 08:34:01 srv02 sshd[4013]: Accepted password for devops from 198.51.100.14 port 50013 ssh2
+Jul 01 09:45:54 jump01 systemd[6524]: Started Session 6524 of User student.
+Jul 01 08:31:25 db01 sshd[4001]: Accepted password for analyst from 198.51.100.90 port 50001 ssh2
+Jul 01 08:27:18 web01 sshd[6000]: Disconnected from authenticating user backup 10.10.20.15 port 45000 [preauth]
+Jul 01 09:27:45 db01 sshd[6403]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 09:53:24 srv01 sshd[6574]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:41:24 db01 systemd[6494]: Started Session 6494 of User devops.
+Jul 01 08:48:18 db01 systemd[6140]: Started Session 6140 of User backup.
+Jul 01 08:04:16 srv01 sshd[1823]: Failed password for devops from 192.0.2.44 port 40023 ssh2
+Jul 01 08:25:30 srv02 sshd[1939]: Failed password for analyst from 192.0.2.44 port 40139 ssh2
+Jul 01 08:10:41 web01 sshd[1858]: Failed password for root from 203.0.113.101 port 40058 ssh2
+Jul 01 09:46:21 srv02 systemd[6527]: Started Session 6527 of User backup.
+Jul 01 09:34:12 srv01 systemd[6446]: Started Session 6446 of User backup.
+Jul 01 08:20:44 web01 sshd[1913]: Failed password for root from 203.0.113.88 port 40113 ssh2
+Jul 01 09:41:42 jump01 sshd[6496]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 09:22:39 db01 sshd[6369]: Disconnected from authenticating user admin 198.51.100.14 port 45369 [preauth]
+Jul 01 09:12:36 srv01 systemd[6302]: Started Session 6302 of User root.
+Jul 01 09:15:18 srv02 systemd[6320]: Started Session 6320 of User service.
+Jul 01 09:39:45 db01 sshd[6483]: Disconnected from authenticating user root 10.10.20.15 port 45483 [preauth]
+Jul 01 08:29:24 jump01 systemd[6014]: Started Session 6014 of User devops.
+Jul 01 08:31:38 web01 sshd[4002]: Accepted password for service from 198.51.100.55 port 50002 ssh2
+Jul 01 09:40:21 web01 sshd[6487]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 09:57:54 web01 sshd[6604]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 09:55:30 db01 sshd[6588]: Disconnected from authenticating user backup 192.0.2.77 port 45588 [preauth]
+Jul 01 08:03:22 srv01 sshd[1818]: Failed password for devops from 198.51.100.55 port 40018 ssh2
+Jul 01 08:52:03 db01 sshd[6165]: Disconnected from authenticating user backup 203.0.113.101 port 45165 [preauth]
+Jul 01 08:33:27 jump01 systemd[6041]: Started Session 6041 of User service.
+Jul 01 09:58:12 web01 sshd[6606]: Disconnected from authenticating user backup 198.51.100.14 port 45606 [preauth]
+Jul 01 08:37:03 srv01 systemd[6065]: Started Session 6065 of User test.
+Jul 01 08:45:00 jump01 sshd[6118]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:28:03 db01 sshd[6405]: Disconnected from authenticating user student 10.10.20.21 port 45405 [preauth]
+Jul 01 08:18:23 srv01 sshd[1900]: Failed password for test from 203.0.113.45 port 40100 ssh2
+Jul 01 08:33:00 jump01 systemd[6038]: Started Session 6038 of User root.
+Jul 01 09:03:00 web01 sshd[6238]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 09:37:39 srv02 sshd[6469]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 09:58:03 db01 systemd[6605]: Started Session 6605 of User test.
+Jul 01 09:19:39 web01 sshd[6349]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 08:26:02 srv01 sshd[1942]: Failed password for service from 192.0.2.77 port 40142 ssh2
+Jul 01 09:25:03 db01 sshd[6385]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:14:36 jump01 sshd[1879]: Failed password for admin from 203.0.113.17 port 40079 ssh2
+Jul 01 08:51:09 web01 sshd[6159]: Disconnected from authenticating user backup 198.51.100.55 port 45159 [preauth]
+Jul 01 08:42:09 srv01 sshd[6099]: Disconnected from authenticating user test 203.0.113.45 port 45099 [preauth]
+Jul 01 09:24:54 srv01 sshd[6384]: Disconnected from authenticating user service 198.51.100.14 port 45384 [preauth]
+Jul 01 08:56:15 srv01 sshd[6193]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 08:20:24 db01 sshd[1911]: Failed password for root from 192.168.56.44 port 40111 ssh2
+Jul 01 08:38:06 srv01 sshd[6072]: Disconnected from authenticating user root 203.0.113.17 port 45072 [preauth]
+Jul 01 08:49:30 srv02 sshd[6148]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 10:00:18 jump01 systemd[6620]: Started Session 6620 of User admin.
+Jul 01 08:44:33 srv02 sshd[6115]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 08:53:51 jump01 sshd[6177]: Disconnected from authenticating user backup 198.51.100.90 port 45177 [preauth]
+Jul 01 08:59:51 srv02 sshd[6217]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 08:21:29 srv01 sshd[1917]: Failed password for invalid user support from 203.0.113.17 port 40117 ssh2
+Jul 01 08:39:27 jump01 sshd[6081]: Disconnected from authenticating user service 203.0.113.101 port 45081 [preauth]
+Jul 01 09:30:45 srv01 sshd[6423]: Disconnected from authenticating user service 192.168.56.44 port 45423 [preauth]
+Jul 01 08:25:03 web01 sshd[1936]: Failed password for devops from 198.51.100.23 port 40136 ssh2
+Jul 01 09:54:00 jump01 systemd[6578]: Started Session 6578 of User root.
+Jul 01 09:46:12 srv01 sshd[6526]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 08:04:27 srv01 sshd[1824]: Failed password for root from 192.0.2.10 port 40024 ssh2
+Jul 01 08:52:21 db01 systemd[6167]: Started Session 6167 of User service.
+Jul 01 08:16:14 db01 sshd[1888]: Failed password for root from 10.10.20.15 port 40088 ssh2
+Jul 01 08:19:07 jump01 sshd[1904]: Failed password for admin from 10.10.20.21 port 40104 ssh2
+Jul 01 09:00:54 db01 systemd[6224]: Started Session 6224 of User root.
+Jul 01 08:41:15 jump01 sshd[6093]: Disconnected from authenticating user test 198.51.100.23 port 45093 [preauth]
+Jul 01 09:20:06 srv02 sshd[6352]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 09:01:48 web01 systemd[6230]: Started Session 6230 of User analyst.
+Jul 01 08:24:28 web01 sshd[1933]: Failed password for service from 203.0.113.101 port 40133 ssh2
+Jul 01 10:00:45 jump01 systemd[6623]: Started Session 6623 of User backup.
+Jul 01 09:15:00 web01 sshd[6318]: Disconnected from authenticating user admin 10.10.20.15 port 45318 [preauth]
+Jul 01 10:00:00 srv02 sshd[6618]: Disconnected from authenticating user backup 192.0.2.77 port 45618 [preauth]
+Jul 01 08:41:24 srv01 sshd[6094]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:18:45 web01 sshd[6343]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 08:13:40 web01 sshd[1874]: Failed password for student from 203.0.113.101 port 40074 ssh2
+Jul 01 09:59:42 web01 sshd[6616]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 08:05:45 jump01 sshd[1831]: Failed password for root from 203.0.113.17 port 40031 ssh2
+Jul 01 08:57:00 srv01 sshd[6198]: Disconnected from authenticating user backup 192.0.2.10 port 45198 [preauth]
+Jul 01 08:12:28 web01 sshd[1868]: Failed password for backup from 198.51.100.14 port 40068 ssh2
+Jul 01 08:58:30 jump01 sshd[6208]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:07:12 srv02 systemd[6266]: Started Session 6266 of User student.
+Jul 01 09:51:54 srv02 sshd[6564]: Disconnected from authenticating user root 203.0.113.17 port 45564 [preauth]
+Jul 01 08:10:52 db01 sshd[1859]: Failed password for student from 203.0.113.88 port 40059 ssh2
+Jul 01 09:53:06 db01 systemd[6572]: Started Session 6572 of User root.
+Jul 01 08:18:37 web01 sshd[1901]: Failed password for invalid user postgres from 203.0.113.17 port 40101 ssh2
+Jul 01 09:33:54 srv01 sshd[6444]: Disconnected from authenticating user test 198.51.100.55 port 45444 [preauth]
+Jul 01 08:50:24 srv01 sshd[6154]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:58:30 jump01 systemd[6608]: Started Session 6608 of User devops.
+Jul 01 09:01:39 db01 sshd[6229]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 08:50:42 srv01 sshd[6156]: Disconnected from authenticating user analyst 10.10.20.21 port 45156 [preauth]
+Jul 01 08:22:02 web01 sshd[1920]: Failed password for analyst from 198.51.100.14 port 40120 ssh2
+Jul 01 10:01:39 web01 systemd[6629]: Started Session 6629 of User backup.
+Jul 01 09:25:48 web01 sshd[6390]: Disconnected from authenticating user student 203.0.113.88 port 45390 [preauth]
+Jul 01 09:44:51 web01 sshd[6517]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 09:10:48 srv02 systemd[6290]: Started Session 6290 of User root.
+Jul 01 09:49:57 srv01 systemd[6551]: Started Session 6551 of User test.
+Jul 01 09:18:00 web01 systemd[6338]: Started Session 6338 of User devops.
+Jul 01 08:25:19 srv01 sshd[1938]: Failed password for student from 198.51.100.23 port 40138 ssh2
+Jul 01 08:19:55 srv01 sshd[1908]: Failed password for analyst from 192.168.56.31 port 40108 ssh2
+Jul 01 09:38:51 srv02 sshd[6477]: Disconnected from authenticating user student 192.0.2.10 port 45477 [preauth]
+Jul 01 09:04:12 srv01 sshd[6246]: Disconnected from authenticating user service 203.0.113.101 port 45246 [preauth]
+Jul 01 09:29:15 jump01 systemd[6413]: Started Session 6413 of User service.
+Jul 01 09:11:06 web01 sshd[6292]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 09:42:18 srv01 systemd[6500]: Started Session 6500 of User student.
+Jul 01 09:35:51 web01 sshd[6457]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:15:45 srv01 systemd[6323]: Started Session 6323 of User backup.
+Jul 01 09:28:57 jump01 sshd[6411]: Disconnected from authenticating user test 192.168.56.31 port 45411 [preauth]
+Jul 01 09:06:36 srv01 sshd[6262]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 08:25:10 jump01 sshd[1937]: Failed password for devops from 10.10.20.15 port 40137 ssh2
+Jul 01 08:12:57 web01 sshd[1870]: Failed password for backup from 192.0.2.77 port 40070 ssh2
+Jul 01 09:01:57 web01 sshd[6231]: Disconnected from authenticating user devops 198.51.100.14 port 45231 [preauth]
+Jul 01 08:30:09 db01 sshd[6019]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 09:05:33 srv01 sshd[6255]: Disconnected from authenticating user root 192.0.2.77 port 45255 [preauth]
+Jul 01 09:21:36 srv02 systemd[6362]: Started Session 6362 of User service.
+Jul 01 09:23:33 db01 sshd[6375]: Disconnected from authenticating user backup 192.168.56.44 port 45375 [preauth]
+Jul 01 09:37:48 jump01 systemd[6470]: Started Session 6470 of User service.
+Jul 01 09:47:42 srv02 systemd[6536]: Started Session 6536 of User devops.
+Jul 01 09:05:24 srv01 systemd[6254]: Started Session 6254 of User service.
+Jul 01 09:59:24 db01 systemd[6614]: Started Session 6614 of User admin.
+Jul 01 09:36:36 web01 sshd[6462]: Disconnected from authenticating user root 203.0.113.45 port 45462 [preauth]
+Jul 01 08:37:21 jump01 sshd[6067]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 08:37:12 srv02 sshd[6066]: Disconnected from authenticating user admin 192.168.56.31 port 45066 [preauth]
+Jul 01 09:37:30 srv02 sshd[6468]: Disconnected from authenticating user test 10.10.20.15 port 45468 [preauth]
+Jul 01 10:01:48 jump01 sshd[6630]: Disconnected from authenticating user backup 192.0.2.25 port 45630 [preauth]
+Jul 01 09:57:27 srv01 sshd[6601]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 09:25:30 db01 sshd[6388]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 08:19:18 srv02 sshd[1905]: Failed password for analyst from 10.10.20.21 port 40105 ssh2
+Jul 01 10:02:06 jump01 systemd[6632]: Started Session 6632 of User root.
+Jul 01 08:34:14 srv01 sshd[4014]: Accepted password for devops from 192.0.2.44 port 50014 ssh2
+Jul 01 09:37:12 jump01 sshd[6466]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:55:57 jump01 systemd[6191]: Started Session 6191 of User test.
+Jul 01 08:40:57 srv02 sshd[6091]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:32:15 srv01 sshd[6433]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 09:58:57 jump01 systemd[6611]: Started Session 6611 of User backup.
+Jul 01 08:32:33 db01 systemd[6035]: Started Session 6035 of User root.
+Jul 01 09:29:24 srv01 sshd[6414]: Disconnected from authenticating user analyst 203.0.113.17 port 45414 [preauth]
+Jul 01 10:04:57 srv01 sshd[6651]: Disconnected from authenticating user devops 203.0.113.101 port 45651 [preauth]
+Jul 01 08:36:36 web01 systemd[6062]: Started Session 6062 of User devops.
+Jul 01 09:19:48 srv02 systemd[6350]: Started Session 6350 of User backup.
+Jul 01 08:40:12 srv01 systemd[6086]: Started Session 6086 of User backup.
+Jul 01 08:43:21 srv01 systemd[6107]: Started Session 6107 of User backup.
+Jul 01 09:20:24 jump01 sshd[6354]: Disconnected from authenticating user admin 192.0.2.25 port 45354 [preauth]
+Jul 01 08:47:51 jump01 systemd[6137]: Started Session 6137 of User backup.
+Jul 01 09:40:03 srv01 systemd[6485]: Started Session 6485 of User analyst.
+Jul 01 08:06:38 srv01 sshd[1836]: Failed password for analyst from 203.0.113.17 port 40036 ssh2
+Jul 01 09:43:03 db01 sshd[6505]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:54:45 web01 sshd[6583]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:30:45 jump01 systemd[6023]: Started Session 6023 of User test.
+Jul 01 09:07:57 srv02 sshd[6271]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 08:15:15 db01 sshd[1883]: Failed password for test from 192.0.2.10 port 40083 ssh2
+Jul 01 08:24:38 srv02 sshd[1934]: Failed password for analyst from 203.0.113.101 port 40134 ssh2
+Jul 01 10:05:42 db01 systemd[6656]: Started Session 6656 of User admin.
+Jul 01 08:59:24 srv02 sshd[6214]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 08:30:36 srv01 sshd[6022]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 09:10:30 srv02 sshd[6288]: Disconnected from authenticating user devops 192.0.2.10 port 45288 [preauth]
+Jul 01 09:51:27 jump01 sshd[6561]: Disconnected from authenticating user test 192.0.2.25 port 45561 [preauth]
+Jul 01 09:36:18 web01 sshd[6460]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 10:06:09 srv01 systemd[6659]: Started Session 6659 of User root.
+Jul 01 09:54:27 jump01 systemd[6581]: Started Session 6581 of User backup.
+Jul 01 08:50:06 web01 systemd[6152]: Started Session 6152 of User service.
+Jul 01 08:00:23 srv02 sshd[1802]: Failed password for analyst from 203.0.113.88 port 40002 ssh2
+Jul 01 09:15:27 srv01 sshd[6321]: Disconnected from authenticating user devops 192.0.2.77 port 45321 [preauth]
+Jul 01 08:40:48 jump01 sshd[6090]: Disconnected from authenticating user student 192.0.2.10 port 45090 [preauth]
+Jul 01 08:36:45 db01 sshd[6063]: Disconnected from authenticating user devops 203.0.113.17 port 45063 [preauth]
+Jul 01 08:55:12 srv01 sshd[6186]: Disconnected from authenticating user service 192.168.56.31 port 45186 [preauth]
+Jul 01 10:02:42 db01 sshd[6636]: Disconnected from authenticating user analyst 192.0.2.77 port 45636 [preauth]
+Jul 01 09:02:15 web01 systemd[6233]: Started Session 6233 of User devops.
+Jul 01 08:55:03 web01 systemd[6185]: Started Session 6185 of User root.
+Jul 01 08:07:27 web01 sshd[1840]: Failed password for backup from 198.51.100.55 port 40040 ssh2
+Jul 01 09:41:33 db01 sshd[6495]: Disconnected from authenticating user service 203.0.113.88 port 45495 [preauth]
+Jul 01 09:18:09 jump01 sshd[6339]: Disconnected from authenticating user admin 192.0.2.77 port 45339 [preauth]
+Jul 01 09:27:09 srv01 sshd[6399]: Disconnected from authenticating user admin 192.0.2.25 port 45399 [preauth]
+Jul 01 08:27:27 srv01 sshd[6001]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:32:33 db01 sshd[6435]: Disconnected from authenticating user devops 192.168.56.44 port 45435 [preauth]
+Jul 01 10:00:36 web01 sshd[6622]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 09:10:12 srv02 sshd[6286]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 08:25:40 srv01 sshd[1940]: Failed password for devops from 198.51.100.90 port 40140 ssh2
+Jul 01 09:16:39 web01 systemd[6329]: Started Session 6329 of User student.
+Jul 01 08:40:21 jump01 sshd[6087]: Disconnected from authenticating user student 198.51.100.23 port 45087 [preauth]
+Jul 01 10:01:30 srv02 sshd[6628]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:59:42 srv01 sshd[6216]: Disconnected from authenticating user service 198.51.100.14 port 45216 [preauth]
+Jul 01 08:01:41 web01 sshd[1809]: Failed password for invalid user administrator from 203.0.113.17 port 40009 ssh2
+Jul 01 09:42:09 jump01 sshd[6499]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 08:37:29 srv01 sshd[4029]: Accepted password for test from 192.0.2.10 port 50029 ssh2
+Jul 01 09:58:48 jump01 sshd[6610]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:13:39 srv01 sshd[6309]: Disconnected from authenticating user test 192.0.2.77 port 45309 [preauth]
+Jul 01 08:47:33 db01 sshd[6135]: Disconnected from authenticating user analyst 203.0.113.17 port 45135 [preauth]
+Jul 01 09:14:06 srv01 sshd[6312]: Disconnected from authenticating user admin 192.0.2.77 port 45312 [preauth]
+Jul 01 08:20:03 web01 sshd[1909]: Failed password for admin from 203.0.113.88 port 40109 ssh2
+Jul 01 09:22:21 jump01 sshd[6367]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 10:05:33 web01 sshd[6655]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 09:35:33 srv02 systemd[6455]: Started Session 6455 of User student.
+Jul 01 09:22:48 srv01 sshd[6370]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:55:12 web01 sshd[6586]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 08:17:37 web01 sshd[1896]: Failed password for invalid user postgres from 203.0.113.17 port 40096 ssh2
+Jul 01 09:57:09 web01 systemd[6599]: Started Session 6599 of User admin.
+Jul 01 08:54:00 srv01 sshd[6178]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 08:11:51 srv01 sshd[1864]: Failed password for service from 10.10.20.21 port 40064 ssh2
+Jul 01 09:27:27 srv01 systemd[6401]: Started Session 6401 of User student.
+Jul 01 09:38:06 db01 sshd[6472]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 08:35:42 db01 systemd[6056]: Started Session 6056 of User backup.
+Jul 01 08:07:04 srv02 sshd[1838]: Failed password for service from 203.0.113.88 port 40038 ssh2
+Jul 01 09:08:42 srv01 sshd[6276]: Disconnected from authenticating user devops 203.0.113.101 port 45276 [preauth]
+Jul 01 09:11:51 web01 sshd[6297]: Disconnected from authenticating user student 192.0.2.10 port 45297 [preauth]
+Jul 01 08:31:57 web01 sshd[6031]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 08:29:15 web01 sshd[6013]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:55:57 jump01 sshd[6591]: Disconnected from authenticating user backup 192.0.2.10 port 45591 [preauth]
+Jul 01 09:39:27 srv01 sshd[6481]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:43:57 srv01 sshd[6111]: Disconnected from authenticating user root 203.0.113.88 port 45111 [preauth]
+Jul 01 09:56:06 web01 sshd[6592]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 08:18:58 web01 sshd[1903]: Failed password for invalid user support from 203.0.113.17 port 40103 ssh2
+Jul 01 10:06:27 srv01 sshd[6661]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 08:18:42 srv02 sshd[1902]: Failed password for test from 198.51.100.14 port 40102 ssh2
+Jul 01 09:22:03 web01 systemd[6365]: Started Session 6365 of User root.
+Jul 01 09:35:06 db01 systemd[6452]: Started Session 6452 of User service.
+Jul 01 09:21:45 srv01 sshd[6363]: Disconnected from authenticating user admin 198.51.100.55 port 45363 [preauth]
+Jul 01 08:35:51 srv02 sshd[6057]: Disconnected from authenticating user student 10.10.20.15 port 45057 [preauth]
+Jul 01 08:50:51 web01 sshd[6157]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 08:52:39 web01 sshd[6169]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 09:12:54 jump01 sshd[6304]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 08:59:15 srv01 sshd[6213]: Disconnected from authenticating user analyst 203.0.113.17 port 45213 [preauth]
+Jul 01 09:38:42 srv02 systemd[6476]: Started Session 6476 of User analyst.
+Jul 01 08:48:09 db01 sshd[6139]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 08:34:27 db01 sshd[4015]: Accepted publickey for backup from 192.0.2.10 port 50015 ssh2
+Jul 01 09:15:09 srv01 sshd[6319]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 08:51:00 db01 systemd[6158]: Started Session 6158 of User student.
+Jul 01 08:28:39 srv01 sshd[6009]: Disconnected from authenticating user backup 198.51.100.55 port 45009 [preauth]
+Jul 01 09:48:54 srv02 sshd[6544]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:32:51 web01 systemd[6437]: Started Session 6437 of User analyst.
+Jul 01 09:39:18 db01 sshd[6480]: Disconnected from authenticating user analyst 192.0.2.44 port 45480 [preauth]
+Jul 01 08:51:54 srv01 systemd[6164]: Started Session 6164 of User service.
+Jul 01 09:48:36 jump01 systemd[6542]: Started Session 6542 of User backup.
+Jul 01 08:41:06 web01 systemd[6092]: Started Session 6092 of User backup.
+Jul 01 09:27:00 srv01 systemd[6398]: Started Session 6398 of User analyst.
+Jul 01 08:07:57 srv01 sshd[1843]: Failed password for test from 203.0.113.17 port 40043 ssh2
+Jul 01 09:14:15 db01 sshd[6313]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 08:57:18 web01 systemd[6200]: Started Session 6200 of User analyst.
+Jul 01 09:42:45 srv02 systemd[6503]: Started Session 6503 of User service.
+Jul 01 09:59:51 db01 systemd[6617]: Started Session 6617 of User backup.
+Jul 01 08:04:51 db01 sshd[1826]: Failed password for test from 10.10.20.21 port 40026 ssh2
+Jul 01 08:36:50 db01 sshd[4026]: Accepted password for service from 192.0.2.77 port 50026 ssh2
+Jul 01 08:48:00 web01 sshd[6138]: Disconnected from authenticating user admin 203.0.113.17 port 45138 [preauth]
+Jul 01 08:44:15 jump01 systemd[6113]: Started Session 6113 of User backup.
+Jul 01 09:03:54 jump01 sshd[6244]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 08:07:33 db01 sshd[1841]: Failed password for analyst from 203.0.113.17 port 40041 ssh2
+Jul 01 09:49:21 web01 sshd[6547]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 08:22:14 srv02 sshd[1921]: Failed password for student from 198.51.100.14 port 40121 ssh2
+Jul 01 08:34:48 db01 systemd[6050]: Started Session 6050 of User devops.
+Jul 01 08:32:51 srv01 sshd[6037]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 09:50:24 db01 systemd[6554]: Started Session 6554 of User admin.
+Jul 01 09:24:36 db01 sshd[6382]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 08:10:21 jump01 sshd[1856]: Failed password for invalid user guest from 203.0.113.17 port 40056 ssh2
+Jul 01 12:00:01 srv01 sshd[9998]: Failed password for from 203.0.113.17 port 22 ssh2
+Jul 01 08:23:18 web01 sshd[1927]: Failed password for student from 203.0.113.45 port 40127 ssh2
+Jul 01 08:57:27 db01 sshd[6201]: Disconnected from authenticating user service 192.0.2.44 port 45201 [preauth]
+Jul 01 08:42:00 web01 systemd[6098]: Started Session 6098 of User test.
+Jul 01 08:38:51 srv01 systemd[6077]: Started Session 6077 of User analyst.
+Jul 01 09:12:27 srv02 sshd[6301]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 09:43:12 jump01 systemd[6506]: Started Session 6506 of User backup.
+Jul 01 08:32:04 web01 sshd[4004]: Accepted password for service from 192.0.2.77 port 50004 ssh2
+Jul 01 09:54:54 srv02 systemd[6584]: Started Session 6584 of User service.
+Jul 01 08:16:42 srv02 sshd[1891]: Failed password for invalid user ubuntu-test from 203.0.113.17 port 40091 ssh2
+Jul 01 08:53:24 srv01 sshd[6174]: Disconnected from authenticating user root 203.0.113.101 port 45174 [preauth]
+Jul 01 09:50:51 srv01 systemd[6557]: Started Session 6557 of User backup.
+Jul 01 08:46:30 db01 systemd[6128]: Started Session 6128 of User devops.
+THIS IS NOT A SYSLOG LINE
+Jul 01 08:55:21 srv01 sshd[6187]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:05:06 web01 sshd[6252]: Disconnected from authenticating user test 203.0.113.88 port 45252 [preauth]
+Jul 01 09:07:30 web01 sshd[6268]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 08:06:27 web01 sshd[1835]: Failed password for student from 203.0.113.17 port 40035 ssh2
+Jul 01 08:32:30 web01 sshd[4006]: Accepted publickey for backup from 192.0.2.10 port 50006 ssh2
+Jul 01 08:40:39 srv02 systemd[6089]: Started Session 6089 of User devops.
+Jul 01 08:30:18 db01 systemd[6020]: Started Session 6020 of User test.
+Jul 01 08:05:23 jump01 sshd[1829]: Failed password for devops from 198.51.100.14 port 40029 ssh2
+Jul 01 09:40:48 web01 sshd[6490]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 08:30:00 srv02 sshd[6018]: Disconnected from authenticating user service 192.0.2.10 port 45018 [preauth]
+Jul 01 09:06:27 srv02 sshd[6261]: Disconnected from authenticating user backup 203.0.113.101 port 45261 [preauth]
+Jul 01 09:41:15 jump01 sshd[6493]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 10:03:45 jump01 sshd[6643]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:57:36 db01 systemd[6602]: Started Session 6602 of User devops.
+Jul 01 09:17:42 jump01 sshd[6336]: Disconnected from authenticating user analyst 192.0.2.44 port 45336 [preauth]
+Jul 01 09:22:12 srv01 sshd[6366]: Disconnected from authenticating user student 198.51.100.90 port 45366 [preauth]
+Jul 01 09:06:09 jump01 sshd[6259]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 08:32:15 db01 sshd[6033]: Disconnected from authenticating user devops 192.0.2.10 port 45033 [preauth]
+Jul 01 08:53:33 web01 sshd[6175]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 08:22:23 web01 sshd[1922]: Failed password for service from 192.0.2.10 port 40122 ssh2
+Jul 01 08:31:03 srv01 sshd[6025]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 09:28:30 db01 sshd[6408]: Disconnected from authenticating user student 192.0.2.44 port 45408 [preauth]
+Jul 01 09:54:18 srv01 sshd[6580]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:36:11 srv02 sshd[4023]: Accepted password for test from 192.0.2.25 port 50023 ssh2
+Jul 01 08:38:15 web01 sshd[6073]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 08:01:10 web01 sshd[1806]: Failed password for admin from 198.51.100.14 port 40006 ssh2
+Jul 01 09:12:45 web01 sshd[6303]: Disconnected from authenticating user admin 10.10.20.21 port 45303 [preauth]
+Jul 01 09:03:09 srv01 systemd[6239]: Started Session 6239 of User admin.
+Jul 01 09:30:00 srv01 sshd[6418]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:08:51 srv01 sshd[6277]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 09:28:12 srv02 sshd[6406]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 09:59:15 jump01 sshd[6613]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 10:02:51 db01 sshd[6637]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:31:03 srv02 systemd[6425]: Started Session 6425 of User admin.
+Jul 01 09:26:24 srv01 sshd[6394]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 08:38:34 web01 sshd[4034]: Accepted password for analyst from 192.0.2.44 port 50034 ssh2
+Jul 01 09:50:15 db01 sshd[6553]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 09:23:15 srv02 sshd[6373]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 08:41:42 srv01 sshd[6096]: Disconnected from authenticating user test 192.0.2.10 port 45096 [preauth]
+Jul 01 08:04:35 srv02 sshd[1825]: Failed password for service from 203.0.113.17 port 40025 ssh2
+Jul 01 09:14:33 web01 sshd[6315]: Disconnected from authenticating user test 198.51.100.23 port 45315 [preauth]
+Jul 01 08:03:11 srv02 sshd[1817]: Failed password for analyst from 198.51.100.23 port 40017 ssh2
+Jul 01 09:19:21 srv02 systemd[6347]: Started Session 6347 of User test.
+Jul 01 09:58:39 jump01 sshd[6609]: Disconnected from authenticating user root 192.168.56.31 port 45609 [preauth]
+Jul 01 08:12:39 srv01 sshd[1869]: Failed password for invalid user support from 203.0.113.17 port 40069 ssh2
+Jul 01 09:17:15 jump01 sshd[6333]: Disconnected from authenticating user service 192.0.2.44 port 45333 [preauth]
+Jul 01 08:05:33 srv01 sshd[1830]: Failed password for test from 203.0.113.17 port 40030 ssh2
+Jul 01 09:00:00 srv01 systemd[6218]: Started Session 6218 of User student.
+Jul 01 08:00:57 web01 sshd[1805]: Failed password for backup from 198.51.100.90 port 40005 ssh2
+Jul 01 09:33:45 srv01 systemd[6443]: Started Session 6443 of User student.
+Jul 01 08:12:01 srv01 sshd[1865]: Failed password for student from 10.10.20.15 port 40065 ssh2
+Jul 01 09:19:57 srv01 sshd[6351]: Disconnected from authenticating user root 10.10.20.15 port 45351 [preauth]
+Jul 01 09:02:24 web01 sshd[6234]: Disconnected from authenticating user test 192.168.56.31 port 45234 [preauth]
+Jul 01 09:51:45 jump01 systemd[6563]: Started Session 6563 of User student.
+Jul 01 09:51:00 srv01 sshd[6558]: Disconnected from authenticating user analyst 192.0.2.44 port 45558 [preauth]
+Jul 01 08:11:33 db01 sshd[1863]: Failed password for student from 192.0.2.10 port 40063 ssh2
+Jul 01 08:01:55 srv02 sshd[1810]: Failed password for analyst from 10.10.20.15 port 40010 ssh2
+Jul 01 08:15:02 web01 sshd[1882]: Failed password for invalid user administrator from 203.0.113.17 port 40082 ssh2
+Jul 01 08:47:42 web01 sshd[6136]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 08:46:03 jump01 systemd[6125]: Started Session 6125 of User devops.
+Jul 01 08:33:35 db01 sshd[4011]: Accepted password for backup from 192.0.2.44 port 50011 ssh2
+Jul 01 08:57:45 srv02 systemd[6203]: Started Session 6203 of User devops.
+Jul 01 08:53:42 jump01 systemd[6176]: Started Session 6176 of User student.
+Jul 01 09:50:33 db01 sshd[6555]: Disconnected from authenticating user root 192.0.2.44 port 45555 [preauth]
+Jul 01 08:37:30 jump01 systemd[6068]: Started Session 6068 of User analyst.
+Jul 01 08:29:06 web01 sshd[6012]: Disconnected from authenticating user analyst 192.168.56.44 port 45012 [preauth]
+Jul 01 08:34:40 web01 sshd[4016]: Accepted password for backup from 198.51.100.90 port 50016 ssh2
+Jul 01 08:03:31 srv02 sshd[1819]: Failed password for invalid user oracle from 203.0.113.17 port 40019 ssh2
+Jul 01 08:21:40 jump01 sshd[1918]: Failed password for root from 203.0.113.17 port 40118 ssh2
+Jul 01 10:05:15 db01 systemd[6653]: Started Session 6653 of User analyst.
+Jul 01 08:37:03 db01 sshd[4027]: Accepted publickey for devops from 198.51.100.55 port 50027 ssh2
+Jul 01 08:10:30 db01 sshd[1857]: Failed password for devops from 203.0.113.101 port 40057 ssh2
+Jul 01 10:00:27 jump01 sshd[6621]: Disconnected from authenticating user root 203.0.113.101 port 45621 [preauth]
+Jul 01 09:27:36 jump01 sshd[6402]: Disconnected from authenticating user root 192.0.2.77 port 45402 [preauth]
+Jul 01 09:15:36 srv01 sshd[6322]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 08:19:41 srv01 sshd[1907]: Failed password for student from 192.0.2.44 port 40107 ssh2
+Jul 01 09:16:12 srv02 systemd[6326]: Started Session 6326 of User admin.
+Jul 01 09:30:18 db01 sshd[6420]: Disconnected from authenticating user backup 192.168.56.31 port 45420 [preauth]
+Jul 01 08:46:21 web01 sshd[6127]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 09:17:33 web01 systemd[6335]: Started Session 6335 of User service.
+Jul 01 09:44:42 srv02 sshd[6516]: Disconnected from authenticating user service 203.0.113.88 port 45516 [preauth]
+Jul 01 09:21:09 srv02 systemd[6359]: Started Session 6359 of User backup.
+Jul 01 09:31:12 srv02 sshd[6426]: Disconnected from authenticating user root 203.0.113.17 port 45426 [preauth]
+Jul 01 09:07:39 jump01 systemd[6269]: Started Session 6269 of User service.
+Jul 01 08:08:39 srv01 sshd[1847]: Failed password for invalid user oracle from 203.0.113.17 port 40047 ssh2
+Jul 01 09:22:57 jump01 systemd[6371]: Started Session 6371 of User test.
+Jul 01 09:23:24 web01 systemd[6374]: Started Session 6374 of User test.
+Jul 01 08:33:18 web01 sshd[6040]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 09:21:54 srv01 sshd[6364]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 10:06:00 srv02 sshd[6658]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 08:52:12 jump01 sshd[6166]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:01:12 srv01 sshd[6226]: pam_unix(sshd:session): session opened for user service(uid=1001) by (uid=0)
+Jul 01 08:32:42 jump01 sshd[6036]: Disconnected from authenticating user devops 192.0.2.44 port 45036 [preauth]
+Jul 01 08:48:36 jump01 sshd[6142]: pam_unix(sshd:session): session opened for user backup(uid=1001) by (uid=0)
+Jul 01 08:10:06 srv01 sshd[1855]: Failed password for invalid user ubuntu-test from 203.0.113.17 port 40055 ssh2
+Jul 01 08:39:54 srv01 sshd[6084]: Disconnected from authenticating user test 198.51.100.23 port 45084 [preauth]
+Jul 01 09:48:00 jump01 sshd[6538]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 09:25:39 srv01 systemd[6389]: Started Session 6389 of User root.
+Jul 01 09:42:00 srv01 sshd[6498]: Disconnected from authenticating user backup 10.10.20.15 port 45498 [preauth]
+Jul 01 09:45:00 db01 systemd[6518]: Started Session 6518 of User analyst.
+Jul 01 08:29:51 jump01 systemd[6017]: Started Session 6017 of User analyst.
+Jul 01 08:55:48 srv01 sshd[6190]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 09:39:36 web01 systemd[6482]: Started Session 6482 of User service.
+Jul 01 08:39:36 srv02 sshd[6082]: pam_unix(sshd:session): session opened for user admin(uid=1001) by (uid=0)
+Jul 01 09:31:57 srv02 systemd[6431]: Started Session 6431 of User student.
+Jul 01 08:05:52 db01 sshd[1832]: Failed password for root from 198.51.100.23 port 40032 ssh2
+Jul 01 09:25:57 jump01 sshd[6391]: pam_unix(sshd:session): session opened for user test(uid=1001) by (uid=0)
+Jul 01 09:58:21 db01 sshd[6607]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 09:29:33 web01 sshd[6415]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 08:33:22 db01 sshd[4010]: Accepted password for analyst from 10.10.20.15 port 50010 ssh2
+Jul 01 09:03:18 srv01 sshd[6240]: Disconnected from authenticating user devops 203.0.113.101 port 45240 [preauth]
+Jul 01 10:01:21 jump01 sshd[6627]: Disconnected from authenticating user admin 192.0.2.10 port 45627 [preauth]
+Jul 01 08:35:45 srv02 sshd[4021]: Accepted publickey for service from 192.0.2.10 port 50021 ssh2
+Jul 01 08:30:54 srv02 sshd[6024]: Disconnected from authenticating user devops 198.51.100.55 port 45024 [preauth]
+Jul 01 10:04:39 srv02 sshd[6649]: pam_unix(sshd:session): session opened for user student(uid=1001) by (uid=0)
+Jul 01 08:23:31 db01 sshd[1928]: Failed password for devops from 192.0.2.77 port 40128 ssh2
+Jul 01 08:38:47 srv02 sshd[4035]: Accepted password for student from 198.51.100.55 port 50035 ssh2
+Jul 01 09:45:09 web01 sshd[6519]: Disconnected from authenticating user student 203.0.113.88 port 45519 [preauth]
+Jul 01 09:18:36 srv02 sshd[6342]: Disconnected from authenticating user test 203.0.113.17 port 45342 [preauth]
+Jul 01 09:46:39 db01 sshd[6529]: pam_unix(sshd:session): session opened for user root(uid=1001) by (uid=0)
+Jul 01 09:38:15 srv02 systemd[6473]: Started Session 6473 of User admin.
+Jul 01 08:31:39 srv01 systemd[6029]: Started Session 6029 of User analyst.
+Jul 01 09:43:30 jump01 sshd[6508]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 09:49:03 db01 systemd[6545]: Started Session 6545 of User test.
+Jul 01 09:52:57 web01 sshd[6571]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 09:55:48 db01 systemd[6590]: Started Session 6590 of User backup.
+Jul 01 09:23:42 srv01 sshd[6376]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Jul 01 09:34:57 jump01 sshd[6451]: pam_unix(sshd:session): session opened for user analyst(uid=1001) by (uid=0)
+Jul 01 09:01:03 srv01 sshd[6225]: Disconnected from authenticating user test 203.0.113.45 port 45225 [preauth]
+Jul 01 09:57:18 srv01 sshd[6600]: Disconnected from authenticating user analyst 192.0.2.10 port 45600 [preauth]
+Jul 01 09:47:15 srv01 systemd[6533]: Started Session 6533 of User admin.

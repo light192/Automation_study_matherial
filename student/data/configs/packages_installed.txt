@@ -1,0 +1,5 @@
+ansible-core 2.17.3
+python3 3.12.3
+openssh-server 1:9.6p1
+ufw 0.36.2
+rsyslog 8.2312.0

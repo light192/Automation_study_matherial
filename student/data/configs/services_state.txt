@@ -1,0 +1,5 @@
+ssh.service active enabled
+ufw.service active enabled
+rsyslog.service active enabled
+nginx.service inactive disabled
+cron.service active enabled

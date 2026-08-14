@@ -1,0 +1,1000 @@
+Jul 04 09:00:00 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:00:17 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:00:34 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:00:51 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:01:08 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:01:25 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:01:42 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:01:59 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:02:16 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:02:33 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:02:50 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:03:07 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:03:24 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:03:41 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:03:58 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:04:15 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:04:32 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:04:49 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:05:06 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:05:23 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:05:40 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:05:57 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:06:14 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:06:31 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:06:48 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:07:05 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:07:22 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:07:39 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:07:56 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:08:13 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:08:30 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:08:47 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:09:04 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:09:21 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:09:38 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:09:55 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:10:12 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:10:29 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:10:46 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:11:03 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:11:20 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:11:37 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:11:54 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:12:11 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:12:28 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:12:45 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:13:02 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:13:19 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:13:36 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:13:53 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:14:10 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:14:27 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:14:44 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:15:01 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:15:18 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:15:35 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:15:52 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:16:09 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:16:26 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:16:43 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:17:00 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:17:17 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:17:34 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:17:51 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:18:08 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:18:25 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:18:42 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:18:59 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:19:16 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:19:33 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:19:50 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:20:07 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:20:24 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:20:41 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:20:58 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:21:15 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:21:32 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:21:49 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:22:06 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:22:23 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:22:40 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:22:57 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:23:14 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:23:31 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:23:48 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:24:05 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:24:22 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:24:39 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:24:56 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:25:13 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:25:30 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:25:47 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:26:04 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:26:21 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:26:38 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:26:55 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:27:12 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:27:29 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:27:46 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:28:03 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:28:20 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:28:37 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:28:54 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:29:11 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:29:28 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:29:45 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:30:02 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:30:19 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:30:36 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:30:53 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:31:10 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:31:27 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:31:44 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:32:01 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:32:18 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:32:35 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:32:52 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:33:09 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:33:26 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:33:43 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:34:00 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:34:17 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:34:34 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:34:51 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:35:08 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:35:25 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:35:42 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:35:59 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:36:16 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:36:33 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:36:50 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:37:07 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:37:24 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:37:41 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:37:58 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:38:15 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:38:32 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:38:49 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:39:06 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:39:23 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:39:40 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:39:57 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:40:14 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:40:31 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:40:48 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:41:05 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:41:22 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:41:39 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:41:56 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:42:13 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:42:30 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:42:47 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:43:04 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:43:21 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:43:38 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:43:55 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:44:12 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:44:29 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:44:46 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:45:03 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:45:20 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:45:37 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:45:54 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:46:11 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:46:28 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:46:45 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:47:02 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:47:19 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:47:36 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:47:53 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:48:10 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:48:27 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:48:44 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:49:01 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:49:18 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:49:35 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:49:52 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:50:09 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:50:26 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:50:43 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:51:00 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:51:17 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:51:34 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:51:51 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:52:08 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:52:25 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:52:42 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:52:59 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:53:16 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:53:33 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:53:50 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:54:07 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 09:54:24 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:54:41 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:54:58 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:55:15 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:55:32 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:55:49 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:56:06 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:56:23 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 09:56:40 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:56:57 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:57:14 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:57:31 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:57:48 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:58:05 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:58:22 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:58:39 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:58:56 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:59:13 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 09:59:30 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 09:59:47 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:00:04 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:00:21 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:00:38 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:00:55 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:01:12 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:01:29 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:01:46 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:02:03 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:02:20 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:02:37 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:02:54 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:03:11 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:03:28 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:03:45 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:04:02 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:04:19 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:04:36 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:04:53 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:05:10 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:05:27 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:05:44 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:06:01 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:06:18 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:06:35 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:06:52 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:07:09 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:07:26 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:07:43 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:08:00 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:08:17 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:08:34 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:08:51 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:09:08 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:09:25 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:09:42 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:09:59 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:10:16 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:10:33 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:10:50 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:11:07 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:11:24 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:11:41 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:11:58 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:12:15 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:12:32 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:12:49 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:13:06 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:13:23 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:13:40 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:13:57 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:14:14 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:14:31 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:14:48 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:15:05 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:15:22 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:15:39 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:15:56 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:16:13 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:16:30 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:16:47 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:17:04 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:17:21 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:17:38 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:17:55 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:18:12 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:18:29 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:18:46 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:19:03 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:19:20 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:19:37 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:19:54 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:20:11 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:20:28 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:20:45 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:21:02 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:21:19 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:21:36 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:21:53 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:22:10 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:22:27 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:22:44 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:23:01 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:23:18 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:23:35 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:23:52 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:24:09 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:24:26 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:24:43 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:25:00 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:25:17 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:25:34 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:25:51 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:26:08 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:26:25 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:26:42 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:26:59 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:27:16 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:27:33 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:27:50 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:28:07 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:28:24 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:28:41 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:28:58 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:29:15 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:29:32 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:29:49 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:30:06 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:30:23 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:30:40 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:30:57 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:31:14 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:31:31 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:31:48 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:32:05 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:32:22 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:32:39 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:32:56 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:33:13 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:33:30 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:33:47 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:34:04 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:34:21 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:34:38 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:34:55 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:35:12 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:35:29 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:35:46 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:36:03 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:36:20 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:36:37 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:36:54 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:37:11 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:37:28 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:37:45 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:38:02 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:38:19 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:38:36 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:38:53 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:39:10 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:39:27 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:39:44 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:40:01 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:40:18 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:40:35 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:40:52 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:41:09 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:41:26 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:41:43 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:42:00 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:42:17 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:42:34 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:42:51 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:43:08 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:43:25 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:43:42 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:43:59 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:44:16 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:44:33 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:44:50 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:45:07 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:45:24 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:45:41 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:45:58 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:46:15 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:46:32 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:46:49 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:47:06 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:47:23 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:47:40 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:47:57 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:48:14 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:48:31 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:48:48 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:49:05 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:49:22 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:49:39 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:49:56 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:50:13 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:50:30 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:50:47 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:51:04 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:51:21 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:51:38 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:51:55 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:52:12 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:52:29 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:52:46 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:53:03 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:53:20 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:53:37 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:53:54 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:54:11 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:54:28 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:54:45 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:55:02 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:55:19 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:55:36 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:55:53 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 10:56:10 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:56:27 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:56:44 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:57:01 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 10:57:18 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:57:35 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:57:52 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:58:09 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:58:26 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:58:43 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:59:00 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:59:17 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 10:59:34 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 10:59:51 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:00:08 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:00:25 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:00:42 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:00:59 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:01:16 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:01:33 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:01:50 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:02:07 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:02:24 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:02:41 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:02:58 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:03:15 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:03:32 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:03:49 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:04:06 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:04:23 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:04:40 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:04:57 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:05:14 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:05:31 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:05:48 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:06:05 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:06:22 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:06:39 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:06:56 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:07:13 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:07:30 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:07:47 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:08:04 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:08:21 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:08:38 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:08:55 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:09:12 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:09:29 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:09:46 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:10:03 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:10:20 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:10:37 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:10:54 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:11:11 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:11:28 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:11:45 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:12:02 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:12:19 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:12:36 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:12:53 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:13:10 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:13:27 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:13:44 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:14:01 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:14:18 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:14:35 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:14:52 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:15:09 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:15:26 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:15:43 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:16:00 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:16:17 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:16:34 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:16:51 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:17:08 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:17:25 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:17:42 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:17:59 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:18:16 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:18:33 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:18:50 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:19:07 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:19:24 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:19:41 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:19:58 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:20:15 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:20:32 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:20:49 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:21:06 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:21:23 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:21:40 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:21:57 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:22:14 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:22:31 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:22:48 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:23:05 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:23:22 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:23:39 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:23:56 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:24:13 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:24:30 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:24:47 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:25:04 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:25:21 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:25:38 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:25:55 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:26:12 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:26:29 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:26:46 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:27:03 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:27:20 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:27:37 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:27:54 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:28:11 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:28:28 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:28:45 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:29:02 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:29:19 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:29:36 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:29:53 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:30:10 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:30:27 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:30:44 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:31:01 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:31:18 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:31:35 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:31:52 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:32:09 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:32:26 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:32:43 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:33:00 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:33:17 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:33:34 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:33:51 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:34:08 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:34:25 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:34:42 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:34:59 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:35:16 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:35:33 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:35:50 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:36:07 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:36:24 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:36:41 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:36:58 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:37:15 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:37:32 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:37:49 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:38:06 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:38:23 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:38:40 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:38:57 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:39:14 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:39:31 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:39:48 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:40:05 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:40:22 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:40:39 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:40:56 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:41:13 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:41:30 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:41:47 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:42:04 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:42:21 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:42:38 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:42:55 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:43:12 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:43:29 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:43:46 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:44:03 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:44:20 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:44:37 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:44:54 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:45:11 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:45:28 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:45:45 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:46:02 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:46:19 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:46:36 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:46:53 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:47:10 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:47:27 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:47:44 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:48:01 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:48:18 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:48:35 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:48:52 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:49:09 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:49:26 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:49:43 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:50:00 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:50:17 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:50:34 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:50:51 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:51:08 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:51:25 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:51:42 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:51:59 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:52:16 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:52:33 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:52:50 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:53:07 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:53:24 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:53:41 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:53:58 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:54:15 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:54:32 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:54:49 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:55:06 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:55:23 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:55:40 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:55:57 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:56:14 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:56:31 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:56:48 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:57:05 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:57:22 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:57:39 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:57:56 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 11:58:13 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:58:30 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:58:47 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:59:04 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 11:59:21 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 11:59:38 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 11:59:55 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:00:12 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:00:29 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:00:46 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:01:03 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:01:20 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:01:37 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:01:54 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:02:11 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:02:28 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:02:45 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:03:02 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:03:19 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:03:36 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:03:53 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:04:10 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:04:27 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:04:44 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:05:01 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:05:18 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:05:35 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:05:52 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:06:09 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:06:26 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:06:43 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:07:00 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:07:17 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:07:34 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:07:51 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:08:08 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:08:25 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:08:42 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:08:59 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:09:16 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:09:33 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:09:50 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:10:07 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:10:24 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:10:41 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:10:58 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:11:15 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:11:32 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:11:49 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:12:06 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:12:23 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:12:40 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:12:57 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:13:14 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:13:31 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:13:48 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:14:05 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:14:22 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:14:39 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:14:56 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:15:13 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:15:30 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:15:47 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:16:04 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:16:21 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:16:38 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:16:55 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:17:12 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:17:29 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:17:46 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:18:03 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:18:20 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:18:37 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:18:54 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:19:11 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:19:28 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:19:45 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:20:02 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:20:19 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:20:36 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:20:53 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:21:10 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:21:27 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:21:44 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:22:01 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:22:18 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:22:35 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:22:52 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:23:09 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:23:26 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:23:43 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:24:00 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:24:17 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:24:34 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:24:51 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:25:08 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:25:25 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:25:42 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:25:59 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:26:16 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:26:33 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:26:50 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:27:07 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:27:24 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:27:41 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:27:58 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:28:15 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:28:32 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:28:49 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:29:06 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:29:23 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:29:40 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:29:57 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:30:14 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:30:31 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:30:48 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:31:05 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:31:22 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:31:39 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:31:56 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:32:13 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:32:30 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:32:47 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:33:04 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:33:21 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:33:38 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:33:55 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:34:12 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:34:29 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:34:46 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:35:03 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:35:20 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:35:37 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:35:54 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:36:11 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:36:28 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:36:45 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:37:02 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:37:19 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:37:36 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:37:53 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:38:10 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:38:27 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:38:44 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:39:01 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:39:18 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:39:35 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:39:52 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:40:09 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:40:26 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:40:43 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:41:00 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:41:17 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:41:34 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:41:51 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:42:08 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:42:25 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:42:42 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:42:59 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:43:16 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:43:33 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:43:50 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:44:07 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:44:24 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:44:41 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:44:58 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:45:15 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:45:32 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:45:49 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:46:06 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:46:23 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:46:40 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:46:57 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:47:14 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:47:31 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:47:48 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:48:05 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:48:22 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:48:39 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:48:56 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:49:13 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:49:30 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:49:47 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:50:04 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:50:21 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:50:38 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:50:55 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:51:12 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:51:29 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:51:46 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:52:03 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:52:20 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:52:37 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:52:54 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:53:11 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:53:28 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:53:45 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:54:02 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:54:19 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:54:36 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:54:53 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:55:10 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:55:27 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:55:44 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:56:01 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:56:18 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:56:35 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:56:52 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:57:09 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:57:26 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:57:43 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:58:00 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:58:17 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 12:58:34 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:58:51 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:59:08 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 12:59:25 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 12:59:42 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 12:59:59 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:00:16 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:00:33 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:00:50 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:01:07 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:01:24 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:01:41 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:01:58 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:02:15 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:02:32 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:02:49 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:03:06 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:03:23 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:03:40 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:03:57 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:04:14 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:04:31 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:04:48 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:05:05 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:05:22 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:05:39 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:05:56 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:06:13 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:06:30 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:06:47 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:07:04 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:07:21 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:07:38 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:07:55 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:08:12 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:08:29 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:08:46 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:09:03 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:09:20 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:09:37 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:09:54 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:10:11 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:10:28 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:10:45 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:11:02 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:11:19 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:11:36 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:11:53 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:12:10 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:12:27 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:12:44 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:13:01 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:13:18 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:13:35 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:13:52 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:14:09 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:14:26 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:14:43 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:15:00 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:15:17 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:15:34 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:15:51 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:16:08 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:16:25 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:16:42 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:16:59 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:17:16 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:17:33 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:17:50 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:18:07 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:18:24 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:18:41 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:18:58 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:19:15 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:19:32 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:19:49 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:20:06 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:20:23 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:20:40 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:20:57 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:21:14 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:21:31 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:21:48 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:22:05 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:22:22 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:22:39 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:22:56 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:23:13 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:23:30 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:23:47 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:24:04 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:24:21 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:24:38 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:24:55 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:25:12 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:25:29 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:25:46 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:26:03 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:26:20 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:26:37 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:26:54 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:27:11 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:27:28 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:27:45 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:28:02 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:28:19 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:28:36 srv01 sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:28:53 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:29:10 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:29:27 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:29:44 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:30:01 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:30:18 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:30:35 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:30:52 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:31:09 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:31:26 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:31:43 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:32:00 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:32:17 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:32:34 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:32:51 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:33:08 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:33:25 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:33:42 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:33:59 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:34:16 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:34:33 srv01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:34:50 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:35:07 srv01 sudo: analyst : TTY=pts/3 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:35:24 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:35:41 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:35:58 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:36:15 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:36:32 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:36:49 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:37:06 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:37:23 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:37:40 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:37:57 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:38:14 srv01 sudo: student : TTY=pts/2 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:38:31 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:38:48 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:39:05 srv01 sudo: analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:39:22 srv01 sudo: analyst : TTY=pts/2 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:39:39 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:39:56 srv01 sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:40:13 srv01 sudo: devops : TTY=pts/1 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:40:30 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:40:47 srv01 sudo: student : TTY=pts/3 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:41:04 srv01 sudo: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jul 04 13:41:21 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:41:38 srv01 sudo: admin : TTY=pts/2 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jul 04 13:41:55 srv01 sudo: devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:42:12 srv01 sudo: devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh
+Jul 04 13:42:29 srv01 sudo: student : TTY=pts/1 ; PWD=/home/student ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:42:46 srv01 sudo: devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Jul 04 13:43:03 srv01 sudo: admin : TTY=pts/3 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh

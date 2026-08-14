@@ -1,0 +1,22 @@
+---
+- name: Demonstrate secure variables without printing their values
+  hosts: linux_servers
+  become: true
+  no_log: true
+  tasks:
+    - name: Create protected note directory
+      ansible.builtin.file:
+        path: /opt/pm5-secure
+        state: directory
+        owner: root
+        group: root
+        mode: "0750"
+
+    - name: Create protected marker from encrypted variable
+      ansible.builtin.copy:
+        dest: /opt/pm5-secure/vault_marker.txt
+        owner: root
+        group: root
+        mode: "0640"
+        content: "secret_sha256={{ vault_admin_note | hash('sha256') }}
+"

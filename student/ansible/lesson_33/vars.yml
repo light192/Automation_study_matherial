@@ -1,0 +1,6 @@
+course_name: PM5 Automation Lab
+training_user: pm5admin
+ssh_hardening_file: /etc/ssh/sshd_config.d/99-pm5-hardening.conf
+permit_root_login: "no"
+max_auth_tries: 3
+login_grace_time: 30

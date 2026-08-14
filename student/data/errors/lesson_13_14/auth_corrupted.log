@@ -1,0 +1,5 @@
+Jul 11 10:00:00 srv01 sshd[100]: Failed password for admin from 203.0.113.17 port 44210 ssh2
+Jul 11 10:00:01 srv01 sshd[101]: Failed password for invalid user from 203.0.113.18 port 44211 ssh2
+Jul 11 10:00:02 srv01 sshd[102]: Failed password for admin from not_an_ip port 44212 ssh2
+Jul 11 10:00:03 srv01 sshd[103]: Failed password for admin 203.0.113.17 port 44213 ssh2
+truncated

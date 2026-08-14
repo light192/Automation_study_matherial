@@ -1,0 +1,7 @@
+server:
+  name: srv01
+  ssh:
+    port: 22
+    permit_root_login: false
+  firewall:
+    enabled: true

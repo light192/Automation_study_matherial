@@ -1,0 +1,1614 @@
+{
+  "source": "pm5-training",
+  "generated_at": "2026-07-13T00:00:00Z",
+  "hosts": {
+    "srv01": {
+      "events": [
+        {
+          "event": "failed_login",
+          "user": "postgres",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 1,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "10.10.20.15",
+          "status": "failed",
+          "line_number": 12,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "guest",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 15,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "203.0.113.45",
+          "status": "failed",
+          "line_number": 17,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "203.0.113.101",
+          "status": "failed",
+          "line_number": 19,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "198.51.100.14",
+          "status": "failed",
+          "line_number": 20,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "192.0.2.77",
+          "status": "failed",
+          "line_number": 26,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 32,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "198.51.100.55",
+          "status": "failed",
+          "line_number": 34,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "203.0.113.45",
+          "status": "failed",
+          "line_number": 35,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "198.51.100.90",
+          "status": "failed",
+          "line_number": 36,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "10.10.20.15",
+          "status": "failed",
+          "line_number": 40,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "10.10.20.15",
+          "status": "failed",
+          "line_number": 49,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "198.51.100.90",
+          "status": "failed",
+          "line_number": 59,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "203.0.113.88",
+          "status": "failed",
+          "line_number": 60,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "2001:db8:dead:beef::1",
+          "status": "failed",
+          "line_number": 64,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "198.51.100.90",
+          "status": "failed",
+          "line_number": 65,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "administrator",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 71,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "203.0.113.101",
+          "status": "failed",
+          "line_number": 83,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "198.51.100.14",
+          "status": "failed",
+          "line_number": 85,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "10.10.20.15",
+          "status": "failed",
+          "line_number": 88,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "support",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 89,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "198.51.100.14",
+          "status": "failed",
+          "line_number": 100,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "192.0.2.25",
+          "status": "failed",
+          "line_number": 106,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "192.0.2.10",
+          "status": "failed",
+          "line_number": 110,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "service",
+          "ip": "192.168.56.44",
+          "status": "failed",
+          "line_number": 111,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "guest",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 113,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "10.10.20.21",
+          "status": "failed",
+          "line_number": 114,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "192.0.2.77",
+          "status": "failed",
+          "line_number": 115,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "10.10.20.21",
+          "status": "failed",
+          "line_number": 119,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "198.51.100.14",
+          "status": "failed",
+          "line_number": 122,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "198.51.100.90",
+          "status": "failed",
+          "line_number": 123,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "198.51.100.90",
+          "status": "failed",
+          "line_number": 124,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "198.51.100.23",
+          "status": "failed",
+          "line_number": 125,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "192.0.2.10",
+          "status": "failed",
+          "line_number": 126,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 130,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "198.51.100.14",
+          "status": "failed",
+          "line_number": 138,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "198.51.100.90",
+          "status": "failed",
+          "line_number": 140,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 145,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "192.168.56.44",
+          "status": "failed",
+          "line_number": 166,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "service",
+          "ip": "203.0.113.45",
+          "status": "failed",
+          "line_number": 167,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "ubuntu-test",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 171,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "192.168.56.31",
+          "status": "failed",
+          "line_number": 175,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 178,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 179,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "203.0.113.101",
+          "status": "failed",
+          "line_number": 188,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "10.10.20.15",
+          "status": "failed",
+          "line_number": 191,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "192.168.56.31",
+          "status": "failed",
+          "line_number": 192,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "192.0.2.10",
+          "status": "failed",
+          "line_number": 198,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "192.0.2.10",
+          "status": "failed",
+          "line_number": 206,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "198.51.100.23",
+          "status": "failed",
+          "line_number": 207,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "10.10.20.21",
+          "status": "failed",
+          "line_number": 213,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "192.0.2.10",
+          "status": "failed",
+          "line_number": 218,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "10.10.20.21",
+          "status": "failed",
+          "line_number": 219,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "198.51.100.55",
+          "status": "failed",
+          "line_number": 221,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "192.0.2.25",
+          "status": "failed",
+          "line_number": 222,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "2001:db8:2::30",
+          "status": "failed",
+          "line_number": 232,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "10.10.20.21",
+          "status": "failed",
+          "line_number": 235,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 236,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 241,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "192.168.56.31",
+          "status": "failed",
+          "line_number": 242,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "guest",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 245,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "198.51.100.23",
+          "status": "failed",
+          "line_number": 246,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "10.10.20.21",
+          "status": "failed",
+          "line_number": 249,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "192.168.56.44",
+          "status": "failed",
+          "line_number": 253,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "192.0.2.25",
+          "status": "failed",
+          "line_number": 255,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "198.51.100.23",
+          "status": "failed",
+          "line_number": 263,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "198.51.100.55",
+          "status": "failed",
+          "line_number": 267,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "198.51.100.55",
+          "status": "failed",
+          "line_number": 272,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "192.0.2.10",
+          "status": "failed",
+          "line_number": 275,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "10.10.20.21",
+          "status": "failed",
+          "line_number": 280,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "10.10.20.15",
+          "status": "failed",
+          "line_number": 285,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "198.51.100.90",
+          "status": "failed",
+          "line_number": 287,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "10.10.20.21",
+          "status": "failed",
+          "line_number": 291,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "198.51.100.23",
+          "status": "failed",
+          "line_number": 293,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "198.51.100.23",
+          "status": "failed",
+          "line_number": 295,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "10.10.20.21",
+          "status": "failed",
+          "line_number": 296,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "198.51.100.90",
+          "status": "failed",
+          "line_number": 297,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "192.0.2.25",
+          "status": "failed",
+          "line_number": 298,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "service",
+          "ip": "198.51.100.23",
+          "status": "failed",
+          "line_number": 299,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "198.51.100.55",
+          "status": "failed",
+          "line_number": 302,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "ubuntu-test",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 317,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "198.51.100.23",
+          "status": "failed",
+          "line_number": 319,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "192.0.2.10",
+          "status": "failed",
+          "line_number": 323,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "administrator",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 329,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "192.168.56.44",
+          "status": "failed",
+          "line_number": 330,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 332,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "203.0.113.88",
+          "status": "failed",
+          "line_number": 336,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "198.51.100.14",
+          "status": "failed",
+          "line_number": 339,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "10.10.20.15",
+          "status": "failed",
+          "line_number": 345,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 347,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "203.0.113.88",
+          "status": "failed",
+          "line_number": 352,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "192.168.56.44",
+          "status": "failed",
+          "line_number": 354,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "10.10.20.21",
+          "status": "failed",
+          "line_number": 357,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "198.51.100.23",
+          "status": "failed",
+          "line_number": 361,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "10.10.20.21",
+          "status": "failed",
+          "line_number": 364,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 370,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "192.0.2.25",
+          "status": "failed",
+          "line_number": 380,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "192.0.2.25",
+          "status": "failed",
+          "line_number": 385,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "192.168.56.31",
+          "status": "failed",
+          "line_number": 391,
+          "severity": "low"
+        }
+      ]
+    },
+    "srv02": {
+      "events": [
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "198.51.100.14",
+          "status": "failed",
+          "line_number": 394,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "192.168.56.44",
+          "status": "failed",
+          "line_number": 396,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "postgres",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 399,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 401,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "support",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 402,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "192.0.2.25",
+          "status": "failed",
+          "line_number": 407,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "198.51.100.14",
+          "status": "failed",
+          "line_number": 410,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "10.10.20.21",
+          "status": "failed",
+          "line_number": 414,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "192.0.2.10",
+          "status": "failed",
+          "line_number": 415,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "203.0.113.88",
+          "status": "failed",
+          "line_number": 421,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "guest",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 423,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "192.0.2.10",
+          "status": "failed",
+          "line_number": 424,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "198.51.100.23",
+          "status": "failed",
+          "line_number": 431,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "192.0.2.25",
+          "status": "failed",
+          "line_number": 432,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "203.0.113.101",
+          "status": "failed",
+          "line_number": 435,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "198.51.100.14",
+          "status": "failed",
+          "line_number": 436,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "203.0.113.101",
+          "status": "failed",
+          "line_number": 438,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "198.51.100.55",
+          "status": "failed",
+          "line_number": 440,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "203.0.113.45",
+          "status": "failed",
+          "line_number": 441,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "198.51.100.23",
+          "status": "failed",
+          "line_number": 444,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "service",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 445,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "service",
+          "ip": "10.10.20.15",
+          "status": "failed",
+          "line_number": 447,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "10.10.20.15",
+          "status": "failed",
+          "line_number": 448,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "192.168.56.44",
+          "status": "failed",
+          "line_number": 452,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "2001:db8:dead:beef::1",
+          "status": "failed",
+          "line_number": 468,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "10.10.20.15",
+          "status": "failed",
+          "line_number": 469,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "10.10.20.15",
+          "status": "failed",
+          "line_number": 470,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "198.51.100.90",
+          "status": "failed",
+          "line_number": 471,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "service",
+          "ip": "192.168.56.31",
+          "status": "failed",
+          "line_number": 472,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "203.0.113.88",
+          "status": "failed",
+          "line_number": 473,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "10.10.20.15",
+          "status": "failed",
+          "line_number": 476,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "192.168.56.44",
+          "status": "failed",
+          "line_number": 483,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "198.51.100.14",
+          "status": "failed",
+          "line_number": 485,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 488,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "198.51.100.90",
+          "status": "failed",
+          "line_number": 489,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "203.0.113.101",
+          "status": "failed",
+          "line_number": 494,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "10.10.20.21",
+          "status": "failed",
+          "line_number": 509,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "192.0.2.77",
+          "status": "failed",
+          "line_number": 510,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "192.168.56.44",
+          "status": "failed",
+          "line_number": 512,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "198.51.100.90",
+          "status": "failed",
+          "line_number": 516,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "203.0.113.88",
+          "status": "failed",
+          "line_number": 521,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "10.10.20.15",
+          "status": "failed",
+          "line_number": 522,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "198.51.100.55",
+          "status": "failed",
+          "line_number": 523,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 526,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "203.0.113.88",
+          "status": "failed",
+          "line_number": 532,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "ubuntu-test",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 533,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "198.51.100.90",
+          "status": "failed",
+          "line_number": 540,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "192.0.2.25",
+          "status": "failed",
+          "line_number": 541,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 543,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "192.168.56.44",
+          "status": "failed",
+          "line_number": 546,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "192.0.2.10",
+          "status": "failed",
+          "line_number": 551,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "198.51.100.14",
+          "status": "failed",
+          "line_number": 552,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "service",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 554,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "198.51.100.23",
+          "status": "failed",
+          "line_number": 558,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "192.168.56.44",
+          "status": "failed",
+          "line_number": 561,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "203.0.113.88",
+          "status": "failed",
+          "line_number": 563,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "10.10.20.15",
+          "status": "failed",
+          "line_number": 566,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "198.51.100.90",
+          "status": "failed",
+          "line_number": 570,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "10.10.20.21",
+          "status": "failed",
+          "line_number": 575,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "203.0.113.101",
+          "status": "failed",
+          "line_number": 583,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "administrator",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 585,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "service",
+          "ip": "10.10.20.21",
+          "status": "failed",
+          "line_number": 589,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "ubuntu-test",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 592,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "10.10.20.21",
+          "status": "failed",
+          "line_number": 596,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "198.51.100.23",
+          "status": "failed",
+          "line_number": 598,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "198.51.100.55",
+          "status": "failed",
+          "line_number": 599,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 615,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "198.51.100.55",
+          "status": "failed",
+          "line_number": 616,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "198.51.100.55",
+          "status": "failed",
+          "line_number": 618,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "ubuntu-test",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 620,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "192.168.56.31",
+          "status": "failed",
+          "line_number": 622,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "192.168.56.31",
+          "status": "failed",
+          "line_number": 625,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "198.51.100.23",
+          "status": "failed",
+          "line_number": 626,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "service",
+          "ip": "198.51.100.14",
+          "status": "failed",
+          "line_number": 627,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "198.51.100.55",
+          "status": "failed",
+          "line_number": 630,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "198.51.100.23",
+          "status": "failed",
+          "line_number": 632,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "198.51.100.23",
+          "status": "failed",
+          "line_number": 634,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "oracle",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 636,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "192.0.2.77",
+          "status": "failed",
+          "line_number": 640,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "198.51.100.90",
+          "status": "failed",
+          "line_number": 643,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 644,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 647,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "service",
+          "ip": "2001:db8::20",
+          "status": "failed",
+          "line_number": 650,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "support",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 655,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "192.0.2.77",
+          "status": "failed",
+          "line_number": 657,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "192.0.2.77",
+          "status": "failed",
+          "line_number": 659,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "student",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 663,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "service",
+          "ip": "203.0.113.45",
+          "status": "failed",
+          "line_number": 665,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "oracle",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 666,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "192.0.2.10",
+          "status": "failed",
+          "line_number": 667,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 670,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "test",
+          "ip": "192.168.56.44",
+          "status": "failed",
+          "line_number": 673,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "devops",
+          "ip": "192.0.2.44",
+          "status": "failed",
+          "line_number": 674,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "analyst",
+          "ip": "203.0.113.88",
+          "status": "failed",
+          "line_number": 682,
+          "severity": "high"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "198.51.100.55",
+          "status": "failed",
+          "line_number": 684,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "203.0.113.101",
+          "status": "failed",
+          "line_number": 685,
+          "severity": "low"
+        },
+        {
+          "event": "failed_login",
+          "user": "root",
+          "ip": "203.0.113.101",
+          "status": "failed",
+          "line_number": 686,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "admin",
+          "ip": "203.0.113.45",
+          "status": "failed",
+          "line_number": 687,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "backup",
+          "ip": "192.0.2.25",
+          "status": "failed",
+          "line_number": 688,
+          "severity": "medium"
+        },
+        {
+          "event": "failed_login",
+          "user": "guest",
+          "ip": "203.0.113.17",
+          "status": "failed",
+          "line_number": 691,
+          "severity": "low"
+        }
+      ]
+    }
+  }
+}

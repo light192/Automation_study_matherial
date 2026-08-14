@@ -1,0 +1,7 @@
+course: PM5 Automation
+hosts:
+  - srv01
+  - srv02
+settings:
+  ssh_port: 22
+  logging: true

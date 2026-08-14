@@ -1,0 +1,7 @@
+---
+- name: Example of a non-idempotent task
+  hosts: linux_servers
+  become: true
+  tasks:
+    - name: Append the same line every run
+      ansible.builtin.shell: echo "PM5" >> /tmp/pm5-demo.txt

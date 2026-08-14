@@ -1,0 +1,12 @@
+---
+- name: Install basic packages and manage SSH service
+  hosts: linux_servers
+  become: true
+  vars:
+    required_packages:
+      - curl
+      - htop
+      - ufw
+  tasks:
+    # TODO: установите required_packages через ansible.builtin.apt
+    # TODO: обеспечьте состояние started/enabled для службы ssh

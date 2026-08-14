@@ -1,0 +1,11 @@
+# Student-generated artifacts
+**/__pycache__/
+**/*.pyc
+**/.venv/
+**/logs/*.log
+**/reports/*.csv
+**/reports/*.json
+**/group_vars/**/vault.yml
+**/*.retry
+.DS_Store
+Thumbs.db

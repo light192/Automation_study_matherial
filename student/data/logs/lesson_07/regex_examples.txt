@@ -1,0 +1,8 @@
+Jul 10 09:14:22 srv01 sshd[1842]: Failed password for admin from 192.0.2.44 port 53122 ssh2
+Jul 10 09:16:11 srv01 sshd[1850]: Failed password for invalid user oracle from 203.0.113.17 port 44210 ssh2
+Jul 10 09:18:21 srv02 sshd[1860]: Failed password for root from 2001:db8::10 port 60211 ssh2
+Jul 10 09:19:22 srv02 sshd[1861]: Accepted publickey for student from 198.51.100.23 port 50211 ssh2
+Jul 10 09:20:11 srv01 sshd[1862]: Failed password for admin from 999.1.1.1 port 22 ssh2
+Jul 10 09:21:11 srv01 sshd[1863]: Failed password for qa-user from 192.0.2.25 port 41221 ssh2
+Jul 10 09:22:11 srv01 sshd[1864]: Failed password for john.doe from 192.0.2.77 port 41222 ssh2
+garbage line without expected fields

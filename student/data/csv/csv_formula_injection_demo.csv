@@ -1,0 +1,6 @@
+user,comment
+student,=1+1
+analyst,"+SUM(1,1)"
+admin,-1+2
+devops,"@SUM(1,1)"
+safe_user,'=@SAFE_EXAMPLE

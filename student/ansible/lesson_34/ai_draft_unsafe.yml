@@ -1,0 +1,14 @@
+---
+- hosts: all
+  become: yes
+  vars:
+    sudo_password: "Admin123!"
+  tasks:
+    - name: Configure SSH quickly
+      shell: |
+        echo "PermitRootLogin yes" >> /etc/ssh/sshd_config
+        echo "PasswordAuthentication yes" >> /etc/ssh/sshd_config
+        systemctl restart ssh
+    - name: Print all variables
+      debug:
+        var: hostvars
